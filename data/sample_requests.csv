@@ -1,0 +1,1001 @@
+request_id,department,request_text,current_stage,priority,recommended_action,created_date
+e8d79558-cd86-4199-b6ac-66ea8db43730,QA,Accessibility testing required,review,low,Create test case,2025-10-23
+4da1d040-7f7b-430c-a82e-eafd2828672d,Project Management,  Risk assessment for Platform Upgrade  ,in_progress,critical,Assign resources,2026-01-01
+45c3c9df-36ad-4986-a383-a5b807f599e0,Sales,Reference call setup with existing customer,submitted,medium,Assign to sales rep,2025-11-27
+a7c93790-2261-439d-bdf7-4ab75dd67f74,HR,I need to schedule interviews for the Product Manager position,approval,medium,Process application,2025-10-07
+a05d1652-69c9-4614-ae8c-40076323f7c4,Development,Load testing required for batch processing,approval,critical,Investigate issue,2025-10-15
+2d2fb3cb-24e3-44ec-85aa-3725343d987d,Finance,Process invoice #28281 from vendor DigiServices,completed,medium,Process payment,2025-12-21
+3257052b-003b-4e6e-8c71-ceacb3ace844,Qa,  Smoke testing for hotfix  ,approval,medium,Create test case,2025-11-06
+a127e758-ec68-44f2-b522-5f80724909ee,Development,Critical bug in search causing data not loading,completed,critical,Investigate issue,2025-12-09
+3b55cb8f-a872-402d-9720-eabec93a5c80,QA,quality metrics report generation,approval,medium,Add to test queue,2025-11-21
+9113cff7-2ef4-443a-b059-4cd332bab8ec,Development,Database migration needed for user_sessions,review,critical,Investigate issue,2025-10-13
+090ff847-6e11-422b-88f1-a3a0d6224838,HR,REQUESTING SABBATICAL LEAVE FOR 3 MONTHS,submitted,critical,Assign to HR specialist,2025-11-30
+c34d14ca-d11d-4441-9fa0-996e0d49f2e6,Development,Code review needed for PR #658,review,high,Investigate issue,2025-12-09
+c1ebbc50-f673-42a9-ab70-906f73b48f4c,Development,Database migration needed for user_sessions,review,medium,Create JIRA ticket,2025-12-19
+65915e9e-e8a0-49b4-9ad0-33a4c532192d,Finance,Payroll adjustment for Sarah Williams,completed,low,Review budget,2025-12-29
+0016f483-9b84-4331-aeb2-3d6eae24e48f,Sales,Sales forecast update for Q3,approval,high,Notify account manager,2025-11-18
+d9e45e16-f4e6-4279-870d-d861c45fb842,Sales,Reference call setup with existing customer,completed,low,Update CRM,2025-10-27
+17a99f82-ce5c-4a30-9c07-849d93f0c98f,Project Management,Retrospective scheduling for sprint 9,submitted,medium,Review timeline,2025-10-20
+ad7168bc-9839-426f-b4fe-8f3ee4d4c62e,Developement,hotfix deployment for production issue,in_progress,medium,Create JIRA ticket,2025-11-22
+7d234277-101b-42cc-9f43-f5e9efdf6bd1,Sales,Lost deal analysis for CloudFirst,approval,low,Notify account manager,2025-11-23
+7a9fb3ac-1862-4bcb-ae56-7bab6f4b4d52,,Scope change request for Migration 2024,approval,low,Schedule meeting,2025-12-09
+746435a3-6595-48e2-85ea-65086a8dac29,Sales,Reference call setup with existing customer,completed,high,Update CRM,2025-11-09
+5c846739-34d1-4d95-b505-46e2c2afc0b2,Project Management,Milestone review for Digital Transformation,submitted,medium,Assign resources,2025-10-13
+e91f2fc0-4fe6-4a77-87db-483e5820df53,Sales,commission dispute for deal-3772,completed,critical,Assign to sales rep,2025-12-20
+bfc43579-2088-41d3-9c9c-9a70f1be5fdd,Sales,Commission dispute for DEAL-9387,approval,medium,Assign to sales rep,2025-10-23
+924ceefe-6c91-4228-8d81-7378726bcdab,Development,Database  migration  needed  for  user_sessions,completed,critical,Schedule code review,2025-12-06
+074b927a-1f24-4b76-92af-5921b47d701b,Development,Load testing required for dark mode,review,critical,Investigate issue,2025-12-19
+0476b6b3-1eb0-4b64-804d-aa1eb6ad5622,Qa,Automation script needed for regression,completed,medium,Update test plan,2025-12-15
+efe20a65-d245-4056-b7f6-0635c8ad78ea,Project Management,Sprint planning for Sales team,review,high,Update project plan,2025-12-22
+4ebd2826-2714-4284-b6bb-94942884c6c2,HR,Employee  Lisa  Anderson  needs  relocation  assistance,submitted,medium,Assign to HR specialist,2025-10-26
+f7ab75e5-6ac8-44fc-b3c9-2b1285c8c6a3,Finance,EXPENSE REPORT SUBMISSION FOR TRAINING,review,high,Route to accounts payable,2025-11-22
+498e6269-76f1-495a-8dd6-ebd4fe513adc,Sales,Proposal needed for Acme Corp deal,submitted,medium,Schedule follow-up,2025-12-28
+1a6069e3-9db5-4adf-bbe9-103a9dc17a86,Development,PERFORMANCE OPTIMIZATION NEEDED FOR BACKEND SERVICE,review,critical,Create JIRA ticket,2025-11-14
+990a3942-484d-4552-91c8-215aab4ce084,Finance,Invoice dispute with vendor TechCorp,in_progress,high,Generate report,2025-12-15
+259c0339-8cde-44ea-a35e-c5a012627495,Finance,Monthly financial report generation,completed,critical,Route to accounts payable,2025-12-09
+f7dd4545-b8f1-49f4-87e7-3f9b43f57e37,HR,Training request for Kubernetes certification,completed,medium,Schedule interview,2025-11-17
+edc484ab-1ec0-4cf7-8a66-d355e36b5fc7,Development,Infrastructure  upgrade  for  backend  service,review,low,Assign to dev team,2025-10-12
+3bd10d88-33b3-4a89-b2fe-7fab1d1c398e,Project Management,Milestone review for Digital Transformation,submitted,medium,Schedule meeting,2025-11-11
+fb407be2-e693-474e-8446-90119ed0f2f8,H R,Training request for PMP certification,approval,medium,Route to HR manager,2025-10-10
+8cd9d9dc-ee4d-4d5a-93e4-76b7abdabe14,Finance,Credit note processing for order #37836,in_progress,high,Process payment,2025-11-02
+29bc0742-6c58-489f-ac9c-9cf5b3e20d09,Sales,New lead follow-up required for Acme Corp,approval,critical,Create proposal,2026-01-01
+31039395-5918-4909-b55b-afa9f94793e4,Development,FEATURE REQUEST FOR REAL-TIME SYNC IN ANALYTICS PLATFORM,completed,critical,Assign to dev team,2025-11-28
+34ae6f46-d3f5-4deb-aee8-faeac05944a3,Saless,Pipeline review meeting setup,submitted,high,Create proposal,2025-12-25
+1d6fd32f-1684-4c79-b4cb-bf5c8fe0e394,Sales,  Contract renewal for Global Industries  ,review,critical,Update CRM,2025-12-24
+ef666f56-077a-44be-a194-e707f51eb72e,Sales,Competitor analysis for cloud services,completed,critical,Assign to sales rep,2025-11-28
+cd65fd2e-986e-41d0-9f37-6144296f4692,HR,Training request for Scrum Master certification,in_progress,critical,Process application,2025-12-28
+46f5ac4b-e3c3-4610-bdb4-7023f8621382,HR,  We need to hire a HR Specialist for the Research team  ,review,low,Assign to HR specialist,2025-10-23
+0999e134-cc57-4c01-a931-4b8dae322b10,HR,Training request for Python certification,review,high,Review request,2025-10-31
+a1856a15-e232-430a-8885-51f2351bfdc7,HR,Overtime  approval  needed  for  Product  team,approval,medium,Review request,2025-10-07
+479c22b1-9e48-4af2-8981-fdc345f2fb26,HR,  Salary review required for Account Manager position  ,approval,critical,Process application,2025-11-20
+3d99051c-2af8-4a80-905b-dd95299f1563,Finance,Payment  processing  for  vendor  SmartSolutions,approval,critical,Send for approval,2025-10-21
+73420d76-b188-47a9-aa47-43715955263c,Sales,  Competitor analysis for cloud services  ,review,low,Create proposal,2025-11-22
+28891b57-ff76-43c8-805e-794e2f26a794,QA,test environment setup needed,in_progress,low,Schedule testing,2025-10-22
+ecda8d58-e69f-4a98-926e-eb6e8c404b06,QA,Automation script needed for regression,completed,low,Schedule testing,2025-10-18
+458ce82c-29a0-4a28-b44a-fa8b5e629e65,HR,Requesting sabbatical leave for 3 months,submitted,low,Process application,2025-11-21
+0b67329c-effd-43e6-a90b-cd7e628a836b,Sales,Proposal needed for Digital Dynamics deal,submitted,critical,Update CRM,2025-10-25
+fdab4795-44b9-4542-9f46-b7eac886fe31,Project Management,Project status report required,in_progress,high,Assign resources,2025-12-19
+e37e0737-d64d-4651-94c7-bd97ce24fc3c,Finance,Reimbursement request for equipment,submitted,critical,Generate report,2026-01-01
+2a52f359-a18d-45ae-a87c-60f179ff96fa,Development,  Critical bug in search causing incorrect calculations  ,completed,medium,Schedule code review,2025-10-14
+eca068e5-d5bc-47e1-b771-7be5da26dfc3,HR,Need to conduct exit interview for departing employee,completed,high,Assign to HR specialist,2025-11-17
+2a2a1c76-d494-4376-a178-d78295d5fbce,Finance,Monthly financial report generation,submitted,low,Route to accounts payable,2025-11-13
+40cc0b95-a815-496b-9520-d48e370e7ea6,QA,Test case creation for export functionality,completed,high,Add to test queue,2025-11-13
+cfe42772-b95d-438f-b460-34cf9bd19ce3,Project Management,  Project timeline update for Digital Transformation  ,approval,medium,Send status update,2025-12-14
+221438bc-f5ce-4f7c-b905-7f515d18ed39,H.R.,Background check needed for new hire,completed,critical,Assign to HR specialist,2025-12-10
+04fd8d4d-d752-41c7-b10d-bfd8f655e40e,QA,User acceptance testing coordination,review,low,Create test case,2025-12-22
+19284a39-dd11-42eb-b4ff-d2cd75a78a7a,Development,Deployment request for production environment,submitted,medium,Create JIRA ticket,2025-11-08
+f0ea5940-b386-4d23-9170-036cf92d7109,Project Management,  Resource allocation needed for Platform Upgrade  ,submitted,low,Review timeline,2025-10-21
+c241adc4-8e79-4059-8db9-ca27654a0be5,Finance,Tax documentation required for 2023 filing,approval,high,Send for approval,2025-12-31
+74626527-fc69-42c7-b43b-8d5ab501c677,Saless,Trade  show  registration  for  TechConf  2024,approval,critical,Create proposal,2025-11-11
+69b3a33a-f2d4-43cc-bd25-10e26a7b847c,Project Management,  Resource conflict resolution  ,in_progress,low,Schedule meeting,2025-12-21
+9024db4d-1ab7-4939-8c0b-e4cd13314aad,Development,Documentation update for REST API v2,completed,low,Investigate issue,2025-10-09
+a9323e5f-216a-47d9-8dc4-5a0bfbc52d3d,HR,I  need  to  schedule  interviews  for  the  Data  Analyst  position,completed,critical,Assign to HR specialist,2025-11-30
+2645eb7e-6162-4e00-a471-088109689cd6,HR,Need to conduct exit interview for departing employee,completed,high,Process application,2025-12-09
+ed15a74f-3d14-4224-b169-cddb44970598,HR,EMPLOYEE LISA ANDERSON NEEDS RELOCATION ASSISTANCE,completed,critical,Route to HR manager,2025-11-08
+f48582d7-42be-4308-8929-2953c7bd465f,HR,Need to conduct exit interview for departing employee,approval,medium,Review request,2025-12-20
+d972184b-a2cd-496f-af16-6498f68147bf,HR,Need to update benefits enrollment for Emily Davis,submitted,low,Route to HR manager,2025-10-06
+2efb6fdf-4156-4dd9-ad71-b7acf4edde82,Project Management,Risk assessment for Digital Transformation,completed,critical,Send status update,2025-11-06
+26d3c307-7d2e-4027-be8e-779afacce8d2,Development,Code review needed for PR #757,approval,critical,Schedule code review,2025-12-05
+26e17423-4b1e-4908-911d-5ed9f8ee5866,Financ,Travel expense claim for client meeting in NYC,review,critical,Review budget,2026-01-01
+67049dd6-1c35-4882-9087-427f5946893c,Development,Deployment  request  for  UAT  environment,approval,medium,Create JIRA ticket,2025-11-15
+ddd8e9b4-f99d-42ae-9447-eea1fef86ab7,FINANCE,Quarterly budget review for Finance,approval,medium,Review budget,2025-11-30
+02e71d90-60ca-4cb8-ac0a-050d2835b887,Project Management,Retrospective scheduling for sprint 11,completed,medium,Assign resources,2025-10-11
+46ba1cef-0525-49c1-8a08-1570deef2b24,Sales,Commission dispute for DEAL-3092,approval,medium,Notify account manager,2026-01-02
+fde8a6f1-e209-4c4b-aa2d-c9f9c53dcfd5,Sales,New lead follow-up required for CloudFirst,approval,medium,Update CRM,2025-10-15
+3467cce6-6547-436b-9182-c944b2cd0c7f,Finance,EXPENSE REPORT SUBMISSION FOR CLIENT ENTERTAINMENT,approval,low,Send for approval,2025-11-13
+b65e031c-8885-4354-945d-84421d41458b,Human Resources,Training request for Python certification,review,low,Process application,2025-11-25
+ab045089-feb7-4b7d-a066-ffd89fb4d4ba,Project Management,Project kickoff meeting setup,review,high,Assign resources,2025-12-04
+f6a6922b-d36f-459a-a1b8-35c6a3fe496c,Project Management,Sprint planning for Research team,in_progress,medium,Schedule meeting,2025-12-04
+15e4822c-9500-4658-a506-b7897d68c993,Sales,RFP response preparation for CloudFirst,in_progress,medium,Assign to sales rep,2025-11-30
+8cbba6a8-9b91-4fd4-addf-732b41f9459b,QA,api testing for /api/v1/users,review,medium,Update test plan,2025-10-31
+958cb23b-0bf7-4dbc-b465-b2f251bb6b71,Sales,Quote request for Cloud Dashboard - quantity 71,completed,medium,Update CRM,2025-11-15
+7fbd75bb-de23-463f-966c-383a462695c3,Development,Load testing required for dark mode,completed,high,Create JIRA ticket,2025-12-31
+37df85c0-1346-4cbc-b042-9555d29dfa02,Project Management,Change management for new workflow implementation,review,medium,Send status update,2025-11-03
+bbf3c47a-992a-4617-a98c-3c3afbb8df51,Finance,Quarterly  budget  review  for  Project  Management,approval,medium,Send for approval,2025-10-22
+4113a60d-e32c-4b09-927f-e35d6e1f3149,Sales,PROPOSAL NEEDED FOR TECHSTART INC DEAL,submitted,high,Assign to sales rep,2025-12-01
+9c8dad12-158f-41cf-a584-d9e84be06fcf,DEVELOPMENT,Load testing required for real-time sync,approval,medium,Deploy to staging,2025-12-19
+d0a51155-1a7d-49c0-a0a5-2650613e5973,Development,  Code review needed for PR #401  ,submitted,high,Deploy to staging,2025-12-10
+5d157a09-a2d8-494e-9932-bc928b3e0ea9,Finance,need financial audit for qa department,completed,critical,Process payment,2025-11-14
+0b9e2665-a46f-4a2e-8986-dec36ca8af3e,QA,User acceptance testing coordination,submitted,medium,Create test case,2025-10-08
+b118e016-1f0e-43ac-a91f-bbe3287c3b2e,Sales,Quote request for Mobile App - quantity 42,review,medium,Assign to sales rep,2025-11-02
+11fc587f-6ea3-44cb-bc8a-874f3be3efeb,HR,EMPLOYEE REFERRAL BONUS CLAIM FOR ROBERT WILSON,approval,high,Assign to HR specialist,2025-12-25
+8ce91c10-de49-4502-8dc0-3f16fd887f30,Sales,Quote request for Cloud Dashboard - quantity 21,submitted,low,Update CRM,2025-10-24
+b55daafe-0394-4137-a042-e61b7537aefc,Sales,Customer onboarding for Acme Corp,review,high,Schedule follow-up,2026-01-03
+2f236aaa-c5f3-4189-96a2-bfcc6344fa9e,Finance,Cost center creation for new project,review,critical,Route to accounts payable,2025-11-04
+05bc8748-f944-4fa7-a689-55eb03d28168,QA,bug triage meeting scheduling,completed,low,Assign to QA lead,2025-12-24
+4106514e-92b4-4dfe-a32c-3f2949257881,Proj Mgmt,Risk  assessment  for  Migration  2024,review,high,Schedule meeting,2025-10-23
+71899718-31f7-4f59-9223-d76784c0e537,Sales,Deal  closing  assistance  for  FutureTech  opportunity,approval,critical,Notify account manager,2025-12-13
+e311ed33-d3b1-4797-88d5-54e539b2644a,QA,API testing for /api/v1/users,approval,high,Add to test queue,2025-11-11
+a58b02d6-9a09-4c18-9ee1-208a81563b4c,HR,Remote work policy exception request,approval,critical,Process application,2025-11-17
+eb4a35b5-3247-46af-8e8c-dc1feb683075,QA,Automation script needed for regression,review,medium,Add to test queue,2025-11-13
+157b027b-9a40-452f-b03d-75aa5de17baf,HR,  Training request for Kubernetes certification  ,submitted,low,Assign to HR specialist,2025-12-04
+b92fa3c5-7a09-416f-bccb-bffc522322d5,QA,Regression testing for release 1.7.7,submitted,critical,Schedule testing,2025-11-09
+885d8bc6-f25a-4165-b63b-463f2c4b4732,HR,  Employee Robert Wilson needs relocation assistance  ,completed,medium,Process application,2025-12-04
+6aee5bf7-8b71-4bc8-9341-fdb58d140ee3,Finance,VENDOR PAYMENT VERIFICATION NEEDED,review,critical,Generate report,2025-11-21
+efbd78f4-6cbf-4a7c-aba9-e94bcb5ef41c,Development,mobile app crash on ipad pro device,completed,critical,Investigate issue,2025-12-27
+be740713-b9e3-48b5-9689-3a2a92928818,SALES,Lost deal analysis for Digital Dynamics,in_progress,critical,Notify account manager,2025-10-08
+76078c0e-387f-4768-a0ed-c4a845c00e70,Development,Third-party library update required,review,critical,Create JIRA ticket,2025-12-15
+f931589d-29a0-4105-a754-7511f6847c06,Sale,Trade show registration for TechConf 2024,review,high,Update CRM,2025-12-24
+50240286-ff37-41db-abec-87c07f371b37,Sales,New  lead  follow-up  required  for  DataDriven  Co,review,critical,Assign to sales rep,2026-01-02
+dacb1b23-0e4e-4269-b9fd-5b6f1447cc4d,HR,Employee referral bonus claim for John Smith,approval,critical,Schedule interview,2025-12-13
+fa5133c4-f08b-49bb-803a-e18c3b98a4ea,Project Management,Cross-team  coordination  meeting,review,critical,Review timeline,2025-11-13
+26375196-c72a-457a-926f-b185c63a7892,Finance,Invoice dispute with vendor InnovateTech,review,medium,Generate report,2025-11-09
+8e4d483e-fb5a-4c0d-8dfe-ea301c83e58b,HR,Request for leave from 2025-12-11 to 2026-01-01,submitted,high,Review request,2025-11-17
+737b4577-e803-4036-9412-9fd87c4b03f1,HR,Training  request  for  Azure  certification,submitted,low,Review request,2026-01-02
+0cef1d46-d972-4e5f-a6e4-2496d15f79cb,Saless,CUSTOMER ONBOARDING FOR DIGITAL DYNAMICS,submitted,high,Schedule follow-up,2025-11-21
+34b3f9fb-28cc-45f7-ad39-79821ea0e88a,Development,New microservice setup for payment gateway,in_progress,low,Assign to dev team,2025-11-23
+f2b1f383-b9d8-4c14-b99b-56910e712b3a,Project Management,Risk assessment for Digital Transformation,review,high,Review timeline,2025-11-04
+307a4977-df9d-4b2d-88e8-479b282d69c7,project management,project kickoff meeting setup,approval,high,Update project plan,2025-10-16
+15fdd4d9-4b31-40da-9eb0-68055d7ec3ad,Sales,Trade show registration for TechConf 2024,in_progress,critical,Create proposal,2025-10-17
+f41677c0-ecb9-420c-b5cb-968d1ff3c62c,,OVERTIME APPROVAL NEEDED FOR SALES TEAM,in_progress,high,Route to HR manager,2025-10-11
+6bee7388-2f91-4ad4-a66e-993806deb557,Development,  Code review needed for PR #662  ,approval,critical,Schedule code review,2025-12-17
+29577a28-89db-4a0c-8b55-5f9316001711,QA,Bug  triage  meeting  scheduling,submitted,medium,Update test plan,2025-12-05
+71b99fde-2a86-4474-a4e8-bf3c15fb660a,Development,CI/CD  pipeline  fix  needed,approval,critical,Assign to dev team,2025-12-06
+d61588a7-e1ac-4fe7-acaf-2252b1258be5,QA,Bug triage meeting scheduling,submitted,medium,Add to test queue,2025-11-03
+96087b39-9c73-4d76-b2e6-b30646304b51,HR,Remote work policy exception request,in_progress,medium,Assign to HR specialist,2025-10-24
+701099d7-d87c-4397-b485-6620e17125bf,Sales,LOST DEAL ANALYSIS FOR TECHSTART INC,completed,critical,Notify account manager,2025-10-15
+32367789-6827-4d01-859c-eb4297d4bc68,Finance,credit note processing for order #98223,approval,medium,Process payment,2025-11-18
+e281bd81-4eab-4bad-b5f7-75b592ffa680,,API integration with payment gateway,in_progress,medium,Create JIRA ticket,2025-10-25
+13dbbe74-8ad2-4c22-b9ab-cf6c88adec03,HR,Update job description for Software Engineer opening,review,low,Route to HR manager,2025-11-20
+e6354f6f-49c0-4b87-b9b1-f2326d46b42f,Project Management,  Project status report required  ,in_progress,high,Review timeline,2025-11-07
+69a1eb92-a72d-414a-8ad5-2f8b67f50b5b,QA,Regression testing for release 2.0.3,review,critical,Update test plan,2025-12-14
+0fe53b50-6099-42e9-86ec-42ec7b74ebb6,QA,Integration testing for auth and payments,review,high,Create test case,2025-12-21
+16232fd4-825b-4738-b5e4-b1aa3ed3b90b,QA,test case creation for export functionality,submitted,medium,Create test case,2025-10-21
+ebab23d6-3761-4f6f-922d-3305ca8110b4,QA,Security testing required for search,completed,medium,Create test case,2025-11-19
+10df02c7-7845-4a29-90e4-b8bfead95724,Finance,Expense report submission for software licenses,review,medium,Process payment,2025-11-19
+345ab9f3-c45c-43bb-a979-3f658c0d3a4d,Finance,Credit note processing for order #58083,approval,medium,Send for approval,2025-10-20
+f925ec2b-a552-42e4-a84a-d55c93d40c75,Project Management,Project kickoff meeting setup,completed,critical,Schedule meeting,2025-11-23
+20446398-cfdd-45bb-a85b-2cba3a99492d,Sales,Partner  registration  for  Channel  Partner  XYZ,approval,low,Create proposal,2025-11-20
+f8cf47f6-7d5f-4bba-9e94-1b3ae793d870,Development,Database migration needed for user_sessions,in_progress,critical,Assign to dev team,2025-12-10
+0ea611a9-e03d-4698-aaac-d0b34e1b12ce,Finance,capital expenditure approval for office equipment,in_progress,critical,Send for approval,2025-10-21
+9e6e619f-e2e8-4d70-8c0f-e07011bd3d4b,Project Management,  Scope change request for Initiative Beta  ,completed,critical,Review timeline,2026-01-02
+5f8241e6-eb0e-44f5-b57b-b9060dace700,HR,requesting sabbatical leave for 3 months,review,medium,Schedule interview,2025-10-18
+0d026aba-783e-42f3-96d2-d0502f20c966,HR,background check needed for new hire,completed,high,Review request,2025-11-16
+0e0288d6-98eb-43e1-8287-345c1ce406d0,QA,Performance testing for batch processing,review,critical,Schedule testing,2025-12-10
+f0fc569d-03d6-462e-9cf3-a4b96b51ee1d,Project Management,Resource conflict resolution,review,high,Send status update,2025-12-04
+d42fcb38-d9b2-46f9-8eb5-df0969f4b014,Project Management,Project timeline update for Initiative Beta,in_progress,critical,Update project plan,2025-10-27
+871ec0dc-937b-47b0-9bb0-a3f444298fee,Development,Refactoring needed in user-profile module,approval,high,Investigate issue,2025-11-12
+82cc8824-26d9-42ba-88a2-5e16bb24c70f,sales,Quote request for Analytics Platform - quantity 48,in_progress,medium,Notify account manager,2025-11-15
+464d542b-7b84-42df-85fb-2444da350290,Sales,RFP response preparation for Digital Dynamics,approval,high,Create proposal,2025-10-10
+f1e2eae2-1475-4c88-9ee1-855d5922f64a,Finance,Petty cash replenishment request,approval,critical,Process payment,2025-12-18
+b7cf24b7-ad3e-46ce-ad5d-79486c084a71,QA,Security testing required for reports,review,low,Update test plan,2025-11-10
+60eb78a9-2138-4a83-898c-c9b126878fbe,HR,Salary review required for Product Manager position,in_progress,critical,Process application,2025-11-05
+26e36ba3-e23a-415b-98f9-ee81d2aa7cd1,Sales,Discount approval for FutureTech deal,approval,low,Update CRM,2025-10-20
+4114f7aa-4166-4254-a6f0-de26db2f75a8,QA,SMOKE TESTING FOR HOTFIX,approval,critical,Assign to QA lead,2025-12-15
+146350d3-6bca-4eb8-82a6-fbaa043e9fc1,HR,Medical leave documentation required,in_progress,low,Route to HR manager,2025-10-13
+60d884cd-2702-4406-bf99-ce6510d4ea22,Project Management,Cross-team coordination meeting,submitted,low,Assign resources,2025-11-09
+16af13a3-ab3d-4799-bd56-fbf9fe237263,Project Management,Retrospective scheduling for sprint 13,submitted,low,Review timeline,2025-12-01
+6cb9df90-112e-49d7-92ec-35c04e4d8cb5,Project Management,Sprint planning for Research team,completed,low,Assign resources,2025-12-02
+1f8e639b-b5ba-43b2-88db-5488d77064af,Project Management,Project closure documentation,in_progress,medium,Send status update,2025-10-16
+dadc8192-f5b5-4acd-ba9b-bfd83cea8948,QA,Smoke testing for hotfix,approval,low,Create test case,2025-12-08
+c4c8dce1-a608-4f69-8a22-c62adb4c4066,Finance,Travel expense claim for client meeting in NYC,in_progress,medium,Process payment,2025-11-14
+289faa6e-8a81-4e8a-91b4-7c1d45e1240e,QA,Regression testing for release 3.6.8,review,high,Create test case,2025-12-17
+cfc09d7f-fd3f-475e-8a99-8b6e54e11d0c,Development,Database migration needed for user_sessions,completed,critical,Schedule code review,2025-10-06
+71954925-5004-41e0-a395-feb9dec44b70,Finance,Budget reallocation from Project Management to QA,review,low,Process payment,2025-12-13
+ba559f78-3f46-40d6-9176-0772ed61c99f,Project Management,Retrospective scheduling for sprint 2,approval,low,Send status update,2025-10-09
+448b4ee8-a0cb-4640-a8fb-130591da0183,Project Management,Project status report required,in_progress,low,Assign resources,2025-11-11
+5812e861-b72f-4ae3-ac5e-0ba1ff217ee0,Finance,Foreign currency payment processing,in_progress,medium,Generate report,2025-10-15
+348ef6ab-7078-4ab6-a9d8-0a5bdc28d93e,Project Management,Project status report required,submitted,medium,Review timeline,2025-12-24
+a8f6b165-7d0f-4827-96c9-acef58ac93cf,Sales,Demo scheduling with CloudFirst,review,high,Assign to sales rep,2026-01-04
+77daa3e9-1c2e-4441-9bc6-963e5b44f825,Finance,Purchase order creation for office equipment,in_progress,low,Send for approval,2025-10-18
+6802b052-7345-44b6-b2fc-ed2bd4cc7b64,Project Management,MILESTONE REVIEW FOR INITIATIVE BETA,in_progress,high,Update project plan,2025-10-24
+6321f612-bde9-421d-8a32-b4648ec5b271,Sales,Deal closing assistance for Global Industries opportunity,completed,critical,Notify account manager,2025-10-07
+7030c0f0-9a44-4472-9fa2-8269be3dde3e,QA,REGRESSION TESTING FOR RELEASE 2.9.8,submitted,medium,Schedule testing,2025-11-10
+e927b6b4-0786-4eb8-a412-3178b10cee56,Sales,contract renewal for acme corp,review,medium,Schedule follow-up,2025-11-29
+56fd4d3a-a8d4-47a7-bb2c-09d8064da791,Project Management,Change management for new workflow implementation,completed,high,Send status update,2025-11-04
+fe17d5c7-9b4a-4b14-b64f-41e24e4e5f33,Finance,Credit note processing for order #30936,submitted,critical,Review budget,2025-11-19
+0e629358-2541-4ed1-923a-ed0114bd7344,Development,DATABASE MIGRATION NEEDED FOR USER_SESSIONS,completed,low,Deploy to staging,2025-10-22
+b48a5c44-85d9-4858-8908-8a72a989ddbd,Finance,Expense report submission for equipment,completed,critical,Send for approval,2025-11-11
+5502fa62-2cd6-4c5d-ac59-a476cad9437c,,Project status report required,approval,medium,Schedule meeting,2025-12-09
+6ad7a222-e859-4f60-858b-2c5d80172a61,HR,Training request for Scrum Master certification,approval,medium,Process application,2025-12-04
+04f3dde9-c9e8-449c-935e-e60b4e6c02cd,Project Management,Stakeholder meeting scheduling,in_progress,low,Schedule meeting,2025-12-05
+d14ca91f-df7e-47d6-bdfe-b8cd3605cb8d,Development,Mobile app crash on iPhone 15 device,submitted,critical,Assign to dev team,2025-12-25
+05bf837d-4a34-4fba-af04-ff9b9f014bb0,Finance,Purchase order creation for office equipment,approval,medium,Route to accounts payable,2025-12-13
+66b3480e-c801-4805-a2de-c48459b87b2a,Development,Performance optimization needed for backend service,review,critical,Assign to dev team,2025-10-20
+6562a854-cf4f-445b-ab9f-bd63b34bae61,QA,BUG TRIAGE MEETING SCHEDULING,review,critical,Update test plan,2025-10-18
+43da38b3-fa40-42dd-a3e5-31881f54151d,HR,background check needed for new hire,in_progress,high,Process application,2025-11-06
+d6807b3d-b51c-4402-9dcd-022682fe7cc0,Development,Security patch required for CVE-2024-1234,in_progress,critical,Create JIRA ticket,2025-12-15
+77045de8-1846-4236-8ca2-ff5e85edf3bf,QA,accessibility testing required,review,low,Update test plan,2025-11-11
+ba501a7f-c5df-422c-8a37-2014b61d88d4,Project Management,dependency tracking update needed,submitted,medium,Review timeline,2025-11-30
+f5bd6bf4-e07a-48a1-99d0-758778d648b1,HR,salary review required for data analyst position,completed,low,Route to HR manager,2026-01-02
+ec5fb1ac-d4ee-4f21-af13-4c99049daadc,Sales,reference call setup with existing customer,approval,critical,Notify account manager,2025-10-19
+b4102456-ec77-4178-b19d-08c9a9f98297,Sales,Contract renewal for Innovation Labs,submitted,high,Create proposal,2025-10-14
+e30edab9-1d77-4c2b-b67c-c6c59130dece,Sales,Lost deal analysis for FutureTech,approval,low,Update CRM,2025-12-11
+829d1509-ef6a-467b-8229-ddf2a91d2549,Financ,reimbursement request for training,approval,high,Generate report,2025-10-13
+4e5af3f8-657f-42bf-8355-1101a822dcc4,Development,Documentation update for REST API v2,completed,critical,Create JIRA ticket,2025-11-29
+623f1d9b-d6d0-4c89-9a61-5bd5e668cca1,Project Management,Budget tracking for Project Alpha,in_progress,medium,Update project plan,2025-12-01
+7fe88f34-003d-4dc9-b697-8b063703292d,Project Management,  Resource conflict resolution  ,submitted,low,Review timeline,2025-10-16
+5d5b394c-4fe0-4548-895d-6eef3b99dc50,QA,Bug report: slow performance,submitted,low,Schedule testing,2025-10-21
+ab64b8d5-14f6-4abb-a24f-5ae4fa1b4e77,Project Management,Retrospective scheduling for sprint 14,in_progress,medium,Review timeline,2025-12-28
+29d8328f-9abd-499c-b3dc-0ee1be224424,Finance,Payment processing for vendor DigiServices,review,medium,Process payment,2025-10-08
+9a7d0a12-1fe2-4307-b521-e01c40c9c714,Finance,Vendor payment verification needed,review,medium,Review budget,2025-12-20
+f433c79d-f6be-48f2-80f1-befe45fdd6e2,SALES,Lost deal analysis for SmartBiz,submitted,medium,Create proposal,2025-12-06
+8546a42b-3ccb-4c51-abdc-4141daee341a,Project Management,  Resource conflict resolution  ,submitted,critical,Assign resources,2025-12-06
+d64fed2d-e737-48b5-b1a3-41ab12bc8cae,QA,API  testing  for  /api/v1/users,in_progress,critical,Update test plan,2025-11-29
+42fda223-a4c1-43a8-9ab8-9a59380c6ab6,Project Management,project kickoff meeting setup,completed,critical,Update project plan,2025-12-04
+770ef51b-ac66-4735-b16a-2a261b7f92d9,Qa,Mobile testing on MacBook Pro,completed,medium,Assign to QA lead,2025-11-20
+8285502b-e389-42fb-a623-6c7f27a0ba1b,QA,Exploratory testing for new feature,completed,medium,Create test case,2025-12-20
+f98706fa-0e84-4f3c-8e44-68b8b83120f7,Financ,Purchase order creation for office equipment,completed,low,Generate report,2025-12-24
+08ffab0b-bd89-49af-aa83-42d326dd33bf,Finance,  Credit note processing for order #11212  ,in_progress,medium,Review budget,2025-11-04
+93e4bf60-cfe1-495b-959e-de847bb469ae,Sales,Sales forecast update for Q1,approval,critical,Schedule follow-up,2025-10-11
+b93ddd51-a8f7-4b43-8ea0-d01b7841d3cf,QA,mobile testing on iphone 15,submitted,medium,Schedule testing,2025-12-07
+f870a853-dadf-4ce2-b4a5-be381af02281,Sales,Contract renewal for Acme Corp,completed,critical,Create proposal,2025-10-06
+e6e1667f-9982-432b-95da-f657fc94ae68,Sales,Sales forecast update for Q2,completed,low,Create proposal,2025-12-14
+0ef9d4ac-232d-49b9-956a-4eec86b11323,HR,I need to schedule interviews for the Account Manager position,completed,high,Route to HR manager,2025-10-14
+371a34e4-b143-49e7-a7e4-8a8c0db1e7be,QA,API testing for /api/v1/users,review,high,Schedule testing,2025-10-09
+e83532c1-e502-4e22-bcb9-dff6e2881ad0,QA,bug report: incorrect calculations,submitted,low,Add to test queue,2025-12-27
+b36ac147-f3e1-42e7-98e0-f83a74144691,,Customer complaint escalation from FutureTech,approval,low,Assign to sales rep,2025-12-13
+137f4776-518c-4420-b110-d41cb9bd1227,Sales,Territory reassignment request,in_progress,medium,Update CRM,2025-12-21
+931a89e5-a9f6-483b-8e70-111359e26f97,Project Management,Milestone review for Project Alpha,review,medium,Assign resources,2025-12-08
+064c71e2-ff51-49a1-be33-1ca0da6053d2,Project Management,Dependency tracking update needed,submitted,high,Assign resources,2025-12-17
+5cf1e555-69df-407d-a34a-08c6be4f047f,Development,CODE REVIEW NEEDED FOR PR #467,review,critical,Assign to dev team,2025-12-09
+a9fb2315-7b20-4fdd-9f0b-27441a649f85,HR,Remote work policy exception request,submitted,high,Process application,2025-11-15
+ce3576ae-fc67-4931-80ed-cb5875b7e266,QA,Performance testing for dark mode,completed,high,Schedule testing,2025-12-24
+032c327a-11c0-4d78-8f71-437cca169d2a,Finance,Petty cash replenishment request,approval,medium,Review budget,2025-12-28
+14cff9c6-c68d-4508-8260-b035e71371d3,,Performance review required for John Smith,review,low,Route to HR manager,2025-11-26
+ba2448e7-e067-4292-a292-3548bdb3efae,QA,Test  coverage  analysis  for  dashboard,completed,high,Add to test queue,2025-12-03
+12da99d9-0fc0-4389-b713-6ef9e296b965,Sales,Territory reassignment request,in_progress,medium,Schedule follow-up,2025-12-24
+79338af9-d4c8-4afa-a66d-d039188a0910,Finance,Capital expenditure approval for office equipment,completed,critical,Review budget,2025-11-30
+b77d3466-07ba-46f4-ab1f-e9385956569f,project management,Stakeholder meeting scheduling,approval,medium,Schedule meeting,2025-10-29
+9b90c796-aa0c-4ba2-9092-eb89151cdbfd,Project Management,Change management for new workflow implementation,approval,critical,Update project plan,2025-11-23
+11954377-1495-4b96-95ef-291a40c5364d,Sales,proposal needed for techstart inc deal,review,high,Notify account manager,2025-10-09
+2de133fb-e042-479c-a9f4-1d8dae4b1f0a,,Request for leave from 2025-12-05 to 2026-01-04,completed,high,Schedule interview,2025-12-28
+e0cc8414-764b-499f-ae5b-34e9b14effa7,HR,I need to schedule interviews for the Finance Analyst position,submitted,critical,Assign to HR specialist,2025-12-15
+0bdf1dd9-0283-4133-b87f-c8a5df7f5269,Finance,Expense report submission for training,in_progress,medium,Process payment,2025-11-26
+bc977c1d-5017-465f-bdda-960c0a620b85,Project Management,RETROSPECTIVE SCHEDULING FOR SPRINT 17,submitted,high,Assign resources,2025-12-16
+d57ab8b5-da14-4bfa-aaf7-95bf34179382,Finance,  Expense report submission for training  ,in_progress,critical,Process payment,2025-10-27
+289fd08a-ee8b-497b-bfc0-d1cadc4eb187,Project Management,project timeline update for project alpha,review,low,Schedule meeting,2025-11-20
+0db6d362-2543-41d2-b6c6-1a61b2c1e69f,Development,Hotfix deployment for production issue,completed,medium,Schedule code review,2025-11-01
+624387b8-31d7-4bfb-86ec-74707e4549cd,HR,Need  to  process  termination  for  Robert  Wilson,review,critical,Process application,2025-10-25
+7f748e06-0706-443c-a9a7-04d23408ddb3,Development,  Mobile app crash on iPhone 15 device  ,review,critical,Create JIRA ticket,2025-11-02
+e369a3da-4c51-4088-841a-7ee7c9b008f1,QA,INTEGRATION TESTING FOR AUTH AND PAYMENTS,completed,high,Assign to QA lead,2025-10-20
+6e176830-5c22-4cdd-a481-bc5601a1c8d0,Finance,Monthly financial report generation,approval,medium,Send for approval,2025-10-08
+d9b513a8-03f8-4602-9c90-0ed4566425ab,Finance,  Budget approval needed for Q1 Sales expenses  ,submitted,low,Send for approval,2025-10-13
+f97a2547-ebc7-410d-b26d-80a07510c5ff,Finace,PURCHASE ORDER CREATION FOR OFFICE EQUIPMENT,submitted,high,Route to accounts payable,2025-12-03
+46394e77-47e8-4e79-bc52-22cf3aa756fc,Development,CI/CD pipeline fix needed,approval,critical,Deploy to staging,2025-10-16
+d8874173-6944-4234-95d1-40613b4361d5,,quality metrics report generation,in_progress,critical,Schedule testing,2025-12-16
+b5ec2601-65a8-4b8e-b824-34eae992a45c,QA,Bug triage meeting scheduling,approval,medium,Assign to QA lead,2025-10-18
+5edaaabe-09df-4450-8be2-53542733ff45,QA,  Test case creation for export functionality  ,completed,critical,Add to test queue,2025-11-13
+f40fa58a-933b-4e70-a7a2-5f27635c1f08,HR,Performance review required for Jennifer Martinez,approval,high,Review request,2025-10-26
+1c438967-d9aa-4d7d-b8b8-ab72de4372f6,Sales,Trade show registration for TechConf 2024,completed,medium,Notify account manager,2025-11-26
+5cfd611e-c28f-4bb9-8952-1a803a678673,Sales,Commission  dispute  for  DEAL-6393,approval,medium,Update CRM,2025-11-28
+58d73ac3-f260-458c-93ef-cc67c54e0f9d,Development,Third-party library update required,completed,medium,Deploy to staging,2025-11-13
+6b15f5da-90bd-4816-ad44-c983f2f045ef,QA,Smoke testing for hotfix,submitted,low,Assign to QA lead,2025-12-31
+7c1696f6-7b9b-4cdf-bea3-88cee9634032,HR,Need to conduct exit interview for departing employee,approval,low,Review request,2025-11-20
+63479d6e-22f1-4b38-bd97-818ce57d9507,Project Management,Sprint planning for Marketing team,completed,low,Update project plan,2025-11-29
+f3f78f35-4a51-443d-8f8d-1366ebfe6748,Project Management,Project closure documentation,in_progress,medium,Review timeline,2025-12-17
+b20960a5-9914-43e4-bcb8-28ad3089d99e,Finance,Tax documentation required for 2024 filing,review,critical,Process payment,2025-12-18
+8037e00b-f8ea-4e6f-8ca2-024a112743d3,Quality Assurance,User acceptance testing coordination,completed,critical,Create test case,2025-11-05
+81991775-c16b-4f29-a532-13c770e348be,Sale,Competitor analysis for cloud services,in_progress,low,Create proposal,2025-10-10
+88da3876-c373-42bc-b7b2-94dba7de13da,Project Management,risk assessment for platform upgrade,approval,low,Review timeline,2025-12-22
+a614e267-5dcc-4fe5-a596-73ae4cc45eef,SALES,Territory reassignment request,submitted,low,Assign to sales rep,2025-12-23
+12ac64ec-70c7-40af-9638-8c8868f20b0b,Sales,upsell opportunity identified at acme corp,completed,high,Schedule follow-up,2025-10-24
+e810388a-f264-4bda-9aac-95dbb95d45c8,,quarterly budget review for hr,review,critical,Send for approval,2025-11-27
+0e81df51-65dd-499b-83bb-2f78e177bc6e,Q.A.,  Performance testing for multi-language support  ,in_progress,low,Add to test queue,2025-11-18
+d02b94c8-14e6-4ab3-8d75-2928836f3729,Sales,Discount approval for CloudFirst deal,approval,high,Update CRM,2026-01-01
+942b0e26-a42d-4c04-9667-57d74c32c06b,HR,Request for leave from 2025-12-09 to 2025-12-28,in_progress,high,Process application,2025-12-16
+a8b486cb-f7cf-43fa-b48f-8c0780c3b344,Human Resources,Update job description for Software Engineer opening,completed,critical,Review request,2025-10-12
+e5b58e84-9f34-451e-ad85-3f7eadd06908,Project Management,Timeline extension request,completed,medium,Assign resources,2025-11-30
+83cfbbf2-84c1-4b25-bf26-c2a89921b421,HR,Need to conduct exit interview for departing employee,in_progress,low,Route to HR manager,2025-12-06
+5d647faa-29eb-42a5-a533-b156b469236c,Sales,Discount approval for CloudFirst deal,approval,low,Create proposal,2025-10-14
+b6d4c323-6b07-42a5-9f49-504e8913ac0b,Project Management,Change management for new workflow implementation,review,low,Update project plan,2025-10-16
+4554ea8a-b0f5-49cc-9cf9-c973b9c947c7,HR,Salary review required for HR Specialist position,completed,critical,Process application,2025-11-27
+e300e0d9-9cb7-4153-9122-cdb280570585,Project Management,Milestone review for Platform Upgrade,approval,high,Send status update,2025-11-24
+ac33fdb3-58dc-42a8-98bb-669092b92b4a,Hr,I  need  to  schedule  interviews  for  the  Data  Analyst  position,approval,high,Process application,2025-12-03
+8bc1f51b-47fc-4ce8-bf95-586c7df429c4,Development,Technical debt cleanup in reports,approval,low,Create JIRA ticket,2025-10-24
+a81e322c-2483-4425-9221-825271ed6d10,Qa,User acceptance testing coordination,in_progress,critical,Schedule testing,2025-12-26
+867a052e-26dd-4875-8461-bb60dbb08820,Finance,Invoice dispute with vendor TechCorp,submitted,medium,Review budget,2025-12-13
+ace791f0-ffd0-42a7-ae7c-fcf904a77fb5,Finance,Expense report submission for office supplies,in_progress,medium,Review budget,2025-10-11
+59e94294-6b40-479b-a78c-c8fed5f3ca32,HR,Need to conduct exit interview for departing employee,completed,low,Process application,2025-10-07
+f07b91db-dfb7-4c51-b7d9-aa59eba644cc,HR,Need to conduct exit interview for departing employee,completed,critical,Schedule interview,2025-12-13
+2c401c06-8929-4250-ad00-3c5151368568,Project Management,Resource  conflict  resolution,approval,medium,Schedule meeting,2025-10-15
+24df32e8-f43a-4bd7-ba10-bee86e477180,Sales,Customer complaint escalation from SmartBiz,submitted,low,Schedule follow-up,2025-12-26
+e2a2b6dd-2323-43a2-a44e-f0b7d1547741,Sales,DEAL CLOSING ASSISTANCE FOR DATADRIVEN CO OPPORTUNITY,in_progress,critical,Assign to sales rep,2025-10-21
+4cc99334-6e6a-4b18-bbe9-0b5c7d63880f,Finance,  Purchase order creation for office equipment  ,approval,high,Route to accounts payable,2026-01-01
+d51bbf1a-adc6-4ee4-ac7c-fbb82c3a9476,Finance,Quarterly budget review for QA,in_progress,critical,Review budget,2025-11-08
+f42601ed-9829-484e-be18-e9d0456f96e6,HR,Remote  work  policy  exception  request,completed,critical,Schedule interview,2025-12-05
+f9f29571-f390-4d60-a22b-936aff6f46f6,HR,Employee Robert Wilson needs relocation assistance,submitted,high,Process application,2025-12-22
+347397f7-8df0-4fc7-8ab6-4ac609260104,Project Management,Project status report required,approval,low,Schedule meeting,2025-10-21
+78db285d-b394-4987-96ec-18fdccf6a3bf,Development,Infrastructure upgrade for backend service,approval,medium,Schedule code review,2025-10-19
+0ab0cccc-bb8a-4e77-8f94-4adf6513977f,Project Management,Scope  change  request  for  Migration  2024,submitted,medium,Review timeline,2025-12-23
+d028c4a6-5df0-4d4e-86b7-f75bd8523cc6,Project Management,Cross-team coordination meeting,approval,high,Update project plan,2025-12-30
+eb4b1a46-b467-4c90-a8fb-19a7d6c5e3e1,Finance,Credit  note  processing  for  order  #33236,submitted,critical,Process payment,2025-12-16
+35b2c952-597f-4b32-a37d-bd74cd151e53,Project Management,Resource conflict resolution,submitted,low,Review timeline,2025-11-15
+e6a8b0a9-49e6-4887-b969-0c31b7ff6b4c,QA,Test environment setup needed,submitted,low,Schedule testing,2025-11-03
+d5de4dfa-c879-48bb-9d59-52f2af7bbc1f,QA,test coverage analysis for notifications,in_progress,high,Update test plan,2025-12-19
+b6fa1d19-6bfe-420b-ba40-1a670ddee857,Sales,Commission dispute for DEAL-6041,completed,low,Update CRM,2025-10-12
+25091149-4187-40d3-8715-129231bcb583,HR,Update  job  description  for  Sales  Representative  opening,submitted,low,Schedule interview,2025-12-12
+0f2f4364-2b28-485e-9296-607b0438081e,Development,Infrastructure upgrade for backend service,completed,medium,Assign to dev team,2025-12-03
+7eede392-53e1-49ff-9cfe-4ced3adfbb8a,Finance,Foreign currency payment processing,approval,high,Send for approval,2025-12-08
+e65f104a-8c73-4ac1-bd53-1c3149a63e1f,Sales,Deal closing assistance for NextLevel Enterprises opportunity,completed,critical,Create proposal,2025-12-19
+ba0d3c1b-7146-4b83-b5b7-27e250380f8e,Project Management,budget tracking for digital transformation,review,critical,Review timeline,2025-12-11
+76da9e05-0fe3-4ccf-abdf-0acc19b2bd2d,Sales,Lost deal analysis for NextLevel Enterprises,completed,low,Update CRM,2025-12-02
+02c017ce-2fe5-42cc-87f5-aa170c30762b,,Stakeholder meeting scheduling,submitted,low,Schedule meeting,2025-11-14
+402a7b7b-7373-43b8-a795-717f1e10d88d,Project Management,Vendor coordination for Digital Transformation,review,critical,Update project plan,2025-10-30
+90b46726-89d3-48b0-ab75-44d5023fed2b,Project Management,Timeline extension request,submitted,high,Send status update,2025-11-05
+89607671-cc89-4576-bfbf-01fd48320aab,Development,login page not loading on chrome,review,medium,Deploy to staging,2025-12-20
+0992b856-7872-4631-b029-8ea11483d516,Development,MOBILE APP CRASH ON IPAD PRO DEVICE,approval,high,Schedule code review,2025-10-13
+d6669b21-1abf-4ded-a836-7d56dc8fb8fb,Saless,Quote request for Enterprise Suite - quantity 77,review,critical,Update CRM,2025-12-08
+5e902569-c7cd-4145-8e9d-890cfe080594,Finance,Reimbursement request for office supplies,completed,medium,Process payment,2025-12-09
+93e6e95a-81b2-4a14-8f5b-b1c88bbf92d2,Finance,Payroll adjustment for Mike Johnson,review,low,Send for approval,2025-11-26
+4859c424-8332-4906-aea7-812431f6223e,HR,Requesting sabbatical leave for 3 months,review,low,Schedule interview,2025-10-28
+7e15d6de-4e31-4c8f-9488-58b168480a64,HR,  Background check needed for new hire  ,completed,low,Assign to HR specialist,2025-12-07
+10bd0fb7-2f9f-430c-87e6-5354621ae8dc,QA,Smoke testing for hotfix,in_progress,critical,Create test case,2026-01-03
+9b077114-bc7b-4086-b34d-f5e90e26c589,Project Management,Stakeholder meeting scheduling,submitted,critical,Assign resources,2025-12-29
+9f8a7165-ffff-47f8-a2c4-5c11a3fc89c8,QA,Quality metrics report generation,submitted,high,Update test plan,2025-12-10
+fa261a34-bf8e-4d69-ac9c-7ca94e1875ac,Finance,  Credit note processing for order #96000  ,in_progress,high,Send for approval,2025-10-10
+b5826232-306b-4ee0-80f7-a22ea6d7aa37,QA,user acceptance testing coordination,review,medium,Schedule testing,2025-11-24
+dc3d0ba3-8cff-4185-bb1a-0c8c0453b248,HR,Medical leave documentation required,approval,critical,Assign to HR specialist,2025-12-22
+0601e682-1a91-45b3-9b62-423d3a72e90f,Sales,New lead follow-up required for SmartBiz,submitted,medium,Schedule follow-up,2025-10-13
+f6e13220-ab55-4088-84fa-ce43c2f28062,Finance,Budget reallocation from Project Management to Sales,in_progress,low,Generate report,2025-10-18
+5443e6f7-2ac7-453b-a335-262de3e6a898,HR,Employee Sarah Williams needs relocation assistance,review,high,Schedule interview,2025-10-15
+a2ec9370-a21e-40dd-b999-bca30dfe850c,Sales,Commission  dispute  for  DEAL-5201,submitted,critical,Create proposal,2025-12-13
+fdffd876-0a09-40bc-b288-14cd69c4ba0a,Sales,Quote request for Enterprise Suite - quantity 64,approval,low,Assign to sales rep,2025-11-02
+8b97cb40-7d58-443d-b0c6-869e4d493aa6,HR,Requesting sabbatical leave for 3 months,completed,low,Route to HR manager,2025-10-11
+da50205f-e0cc-4336-b851-2e8c19498586,Sales,Territory reassignment request,review,low,Schedule follow-up,2025-11-06
+eda07502-4634-41c1-b100-eff121cd6535,Finance,Expense report submission for equipment,submitted,critical,Review budget,2025-10-27
+d3391b7c-3a31-4c22-9c6c-05f9f86bb54e,Finance,Petty cash replenishment request,submitted,medium,Generate report,2025-11-08
+4b4dec6e-7c04-4987-b2ad-71b38248fda0,Developement,New microservice setup for payment gateway,approval,critical,Deploy to staging,2025-10-14
+7c133cee-8c71-4173-805c-bae6433c2452,Finance,Travel expense claim for client meeting in NYC,review,critical,Generate report,2025-11-19
+9ed0b5f3-430f-4ad8-a93f-3c62419250b2,Sales,Discount approval for Acme Corp deal,in_progress,low,Create proposal,2025-11-09
+a5320dff-f50f-4b71-9525-25b9eb6936a1,,Demo scheduling with SmartBiz,completed,low,Assign to sales rep,2025-11-06
+9074297a-73f5-4a60-bcda-cd96abffd443,QA,Performance testing for real-time sync,review,critical,Assign to QA lead,2025-12-12
+7ed98df3-f54a-4342-857d-1166f8cb79bf,Finance,Purchase order creation for office equipment,approval,low,Route to accounts payable,2025-12-31
+42f337bc-c232-40e7-a333-4643cccdc7f8,DEVELOPMENT,HOTFIX DEPLOYMENT FOR PRODUCTION ISSUE,completed,low,Schedule code review,2025-12-15
+6ac6d72a-a696-4abc-a71f-6a0e94f9f41e,Development,Code review needed for PR #622,completed,high,Schedule code review,2025-11-27
+9929be45-bd60-4d4e-b2de-480410168447,Sales,Territory reassignment request,submitted,low,Update CRM,2025-10-20
+623782c8-bb56-4d3b-8bc2-e62231fb40a0,,I need to schedule interviews for the Finance Analyst position,in_progress,high,Process application,2025-10-20
+8e2b0f57-452e-42a0-b556-5e5407edb116,,Accessibility testing required,in_progress,medium,Update test plan,2025-12-23
+18f0aadf-602f-4e2f-b6c7-3e2ea23a1c5c,Development,Deployment request for production environment,completed,medium,Assign to dev team,2025-11-04
+a0d24355-c7cb-4a40-9505-6e664572e1da,QA,Smoke testing for hotfix,approval,medium,Update test plan,2025-10-15
+0bf5e121-ea06-4eb3-9fe3-19c2486e4eb9,,Quality metrics report generation,approval,high,Assign to QA lead,2025-11-21
+92678a70-1d0e-4a5d-bd19-260047e5e2fc,Sales,Sales forecast update for Q2,approval,medium,Create proposal,2025-11-22
+d3564896-9d30-4c3b-9e7c-d55ea48f2141,QA,Cross-browser testing for real-time sync,submitted,medium,Assign to QA lead,2025-10-25
+4e39f98a-fac1-4c12-969d-ee1f158b0d10,Finance,Budget reallocation from Project Management to Project Management,approval,medium,Route to accounts payable,2025-11-29
+1e82d8b2-2402-463f-8f5c-ab0fc59eaf14,Finance,Payment  processing  for  vendor  ProBusiness,completed,low,Review budget,2025-11-04
+8f011af0-a104-4c3c-8e77-d3425b2f157d,PM,Risk assessment for Platform Upgrade,completed,medium,Send status update,2025-10-29
+03ad5a6b-0161-4c50-bd9a-5cdc408c1430,Sales,  Lost deal analysis for NextLevel Enterprises  ,completed,critical,Schedule follow-up,2025-10-10
+3b654a70-262f-4591-9c39-159ae57c0b18,HR,Need to process termination for David Brown,review,low,Process application,2025-11-02
+2e1e75bb-f969-42d9-8913-a5a516f14073,Sales,Commission dispute for DEAL-6115,submitted,medium,Notify account manager,2025-10-22
+97abd67b-1edb-4077-80db-cdf22b8c868a,HR,Emergency contact update for John Smith,submitted,medium,Process application,2025-11-22
+277bac98-7e8b-4f62-af57-8e6ae90dbc19,Finance,Process invoice #53547 from vendor ProBusiness,review,high,Route to accounts payable,2025-11-15
+2abc1d9c-c1d7-4121-8d7c-4c50ec701d90,Sales,Customer complaint escalation from FutureTech,completed,critical,Create proposal,2025-10-14
+c09f9535-c1f6-47ab-a622-c708cda52b73,QA,Quality metrics report generation,in_progress,medium,Assign to QA lead,2025-12-09
+327ed086-9394-4036-8234-5f1339f7ec6f,Project Management,Cross-team coordination meeting,in_progress,medium,Assign resources,2025-10-17
+d7c5837b-bacf-4ae5-8d4a-b53db00c779b,Sales,Partner registration for Channel Partner XYZ,completed,low,Update CRM,2025-10-06
+f520b4f2-c647-4b33-8eeb-95ff051d862a,Finance,  Cost center creation for new project  ,submitted,low,Review budget,2025-11-05
+8d88cd67-dd37-4d7d-b58f-33bb58fb237b,Finance,PETTY CASH REPLENISHMENT REQUEST,review,critical,Route to accounts payable,2025-12-24
+7010e855-0f9f-4395-a91e-2b3387bcfc7a,,Scope change request for Platform Upgrade,approval,low,Send status update,2025-11-01
+c469662a-be9a-40b4-bb62-f26f41e11c02,QA,Accessibility testing required,review,critical,Add to test queue,2025-12-02
+e2d71a07-4145-4d9a-9762-0846c9eee283,Sales,Contract renewal for NextLevel Enterprises,in_progress,medium,Update CRM,2025-12-03
+81fad244-7d94-4018-9d88-e5b4af77a0f2,Finance,Process invoice #85413 from vendor GlobalSupply,completed,critical,Process payment,2025-10-17
+da6ae98e-4c95-43e4-8fba-9afd9361ded0,Development,Mobile app crash on iPhone 15 device,approval,low,Schedule code review,2025-11-15
+ef8f6c0d-ae82-41d4-8ba2-430eae4c381d,Finance,  Need financial audit for Sales department  ,completed,medium,Route to accounts payable,2025-12-09
+43078c0f-e074-49c0-a699-76b43245f352,Sales,Demo scheduling with Innovation Labs,completed,critical,Assign to sales rep,2025-11-06
+e9e47474-3313-4580-9e23-351698bddf86,HR,Performance review required for Robert Wilson,review,low,Review request,2025-10-29
+9fcd23d9-7e11-437c-9185-39a88be8d789,Development,DEPLOYMENT REQUEST FOR PRODUCTION ENVIRONMENT,submitted,low,Create JIRA ticket,2025-12-15
+7e11e11d-776b-4e9d-a03b-85ffd1354914,Project Management,Project closure documentation,approval,low,Review timeline,2025-10-18
+f8f7d50a-835a-40bb-948e-0168f63955a2,Development,Infrastructure upgrade for backend service,submitted,high,Deploy to staging,2025-11-24
+c96889d7-87fb-48b4-af86-19e8e6954508,Development,New microservice setup for payment gateway,approval,high,Create JIRA ticket,2025-10-23
+3bf19a22-6bea-4eb1-9c5f-7dd523970971,QA,user acceptance testing coordination,approval,high,Schedule testing,2025-10-24
+63fa8f1f-ca78-4fac-a7b9-8b886cab2c6b,QA,User acceptance testing coordination,in_progress,medium,Create test case,2026-01-04
+43e06ff3-5b98-4d8a-a301-1aabb440fb81,Development,Mobile app crash on MacBook Pro device,in_progress,critical,Deploy to staging,2025-12-10
+4ee7f2af-2761-48b2-9475-4a96f434e458,Project Management,Team capacity planning needed,completed,low,Send status update,2025-11-17
+eb4f8bcb-6aa5-4615-aae5-458f961aab0e,Development,  Feature request for export functionality in API Gateway  ,review,low,Schedule code review,2025-10-11
+0beb0330-e2c3-4967-ad10-7bb26fdbe85b,Development,  Code review needed for PR #250  ,in_progress,medium,Investigate issue,2025-12-19
+c6a57e92-5a02-4c91-b5a4-f06d54938374,Finance,monthly financial report generation,submitted,critical,Route to accounts payable,2026-01-04
+2ff5535a-ab0f-49d3-9737-8ad9fe9985ac,Sales,COMMISSION DISPUTE FOR DEAL-9669,completed,low,Assign to sales rep,2025-12-31
+f5b5c657-0cd8-407a-ab74-0a757863d524,Sales,Proposal needed for Global Industries deal,approval,high,Assign to sales rep,2025-11-06
+50664da3-5b4b-4a80-a279-bdfe3e7b3d15,Development,  Login page not loading on Firefox  ,in_progress,low,Schedule code review,2025-12-31
+f7c51921-b14d-409f-8057-fa819988a7e5,Finance,Payment processing for vendor SmartSolutions,in_progress,high,Process payment,2025-10-06
+4cf72fcf-67bd-4fa0-a7f9-c1f4e2f92aed,Finance,Monthly financial report generation,in_progress,high,Route to accounts payable,2025-11-19
+c3a90544-3d4e-4220-a8bf-eed6977bec88,QA,SMOKE TESTING FOR HOTFIX,submitted,critical,Add to test queue,2025-11-19
+f84a0144-8b3d-430c-84f3-9b53fca00fa4,Development,Technical debt cleanup in search,approval,critical,Deploy to staging,2025-10-25
+86260bc9-23aa-4607-9577-aa358926693c,Financ,Payroll  adjustment  for  Lisa  Anderson,review,critical,Generate report,2025-10-11
+772595ba-8b9b-4a2c-bd3b-7c8defc37103,Hr,Employee referral bonus claim for Emily Davis,in_progress,medium,Review request,2025-11-06
+e206c0f1-861c-417a-bd39-6bae5d236c41,Development,CI/CD PIPELINE FIX NEEDED,review,low,Assign to dev team,2025-10-31
+98321074-cc33-4c34-8e56-927ae7fdde87,HR,Background check needed for new hire,submitted,medium,Assign to HR specialist,2025-12-22
+de424c21-21f9-493b-9130-687269415474,HR,Request for leave from 2025-12-12 to 2026-01-03,review,low,Assign to HR specialist,2025-12-28
+89ecc003-b058-4ad8-a4a3-364adf7d3bb4,Finance,Budget reallocation from Development to Sales,review,high,Generate report,2026-01-01
+744f3e96-5d03-4515-b008-650c36860dfd,Development,CI/CD  pipeline  fix  needed,submitted,critical,Deploy to staging,2025-11-05
+f9b1ff7e-c7fc-4195-a544-44b565d577f9,Project Management,Project status report required,review,low,Schedule meeting,2025-11-01
+182ab4bb-afb7-4751-8ff3-f514ecc4cd3d,HR,We need to hire a Software Engineer for the Sales team,submitted,low,Schedule interview,2025-11-02
+37d9e2b6-cac0-4a15-8dc4-7f602244e3b1,Development,Refactoring  needed  in  authentication  module,in_progress,high,Deploy to staging,2025-12-10
+2e000f86-546a-4b6c-bcd9-b6d00be4036e,Qa,Test coverage analysis for authentication,in_progress,low,Assign to QA lead,2025-11-12
+198e01c4-50a7-4a12-a2e6-0af4ba8529b1,Project Management,Project closure documentation,review,high,Send status update,2025-11-21
+c8f3289c-2712-4dce-a80b-51926c9877cd,Sales,Commission dispute for DEAL-3848,in_progress,low,Update CRM,2025-12-26
+a95ea3cc-bbe0-4f79-9359-3e6ff838fb60,Development,Deployment request for development environment,review,critical,Deploy to staging,2025-11-21
+4c0c9e4b-28bf-4114-b6f3-04c11f0fc7c6,Project Management,Budget  tracking  for  Platform  Upgrade,submitted,critical,Schedule meeting,2026-01-04
+e083770e-2e10-43fa-8d96-f75c68d21b0f,Development,Login page not loading on Edge,completed,critical,Investigate issue,2026-01-02
+d3a8bca7-8718-42eb-a129-13b5da3b8636,HR,Need to process termination for James Taylor,submitted,low,Assign to HR specialist,2025-12-18
+92a61bac-928b-4b49-abca-35ef43c6fb3f,QA,Test coverage analysis for notifications,in_progress,high,Create test case,2025-10-26
+b6da901b-df85-4109-8df7-48fc1ebc9d20,Development,CI/CD pipeline fix needed,review,high,Assign to dev team,2025-12-11
+599a6145-ae7e-4abc-8e61-186feab1c24d,QA,Test data preparation for regression,completed,medium,Add to test queue,2025-12-11
+691caf1e-e0f3-4362-a1c7-5cc606d30dd5,QA,Test case creation for real-time sync,completed,medium,Add to test queue,2026-01-01
+5210b8f6-8864-43cc-99db-e9673b9350fb,Sales,Pipeline review meeting setup,in_progress,high,Notify account manager,2025-12-30
+10118f25-6875-498a-a9ca-d960b25b85ed,Finance,Capital expenditure approval for office equipment,in_progress,low,Send for approval,2025-10-28
+eabb410f-121c-4a7c-b800-7d2e03a91c57,Development,Infrastructure upgrade for backend service,review,low,Investigate issue,2025-11-11
+e7ca674f-3930-4801-a964-b0038fbb71c1,Finance,reimbursement request for travel,submitted,critical,Route to accounts payable,2025-12-25
+d743ee98-4e16-4cfd-a1a3-071c35abcd48,Sales,Discount approval for TechStart Inc deal,in_progress,critical,Assign to sales rep,2025-11-14
+e34c56fa-770f-4a72-b56b-e77e0060076e,QA,  Test coverage analysis for authentication  ,approval,critical,Add to test queue,2025-11-05
+d3b34f52-8dd1-4de8-9ea7-3515548d3404,QA,Test environment setup needed,review,critical,Update test plan,2025-10-28
+734713ce-898f-48e6-84bf-b6579e09e7d9,HR,Remote work policy exception request,approval,medium,Review request,2025-11-21
+965412c3-7029-477b-9878-5e51a91b471f,DEVELOPMENT,CI/CD pipeline fix needed,approval,high,Create JIRA ticket,2025-12-29
+9bcc428c-cbb8-4758-ad50-7e05c1fd31f5,HR,Team building event planning for Support department,approval,high,Assign to HR specialist,2025-11-26
+59d1abb4-f933-4ef8-ab35-a07ca77f6b7c,Sales,Sales forecast update for Q2,in_progress,medium,Schedule follow-up,2025-12-27
+5aea88b9-3836-4b39-bbce-962db8dd99e5,Finance,Budget reallocation from Finance to Finance,approval,high,Generate report,2025-11-29
+b39a9a53-231d-4df0-a736-b136d68e2273,Dev,Deployment request for development environment,in_progress,medium,Schedule code review,2025-11-24
+3cef8538-fcac-4e21-8d59-a7d4898044bb,QA,Quality metrics report generation,approval,medium,Update test plan,2025-12-29
+5d1a5204-6b66-47ff-97b9-dc18262a706c,Finance,INVOICE DISPUTE WITH VENDOR GLOBALSUPPLY,completed,critical,Generate report,2025-10-29
+139844cb-633f-4454-bf13-eb09408fd89b,Finance,BUDGET REALLOCATION FROM HR TO PROJECT MANAGEMENT,review,medium,Review budget,2025-11-07
+e42f7b9d-2957-4d12-90b3-d92a28632bc5,Sales,Contract renewal for NextLevel Enterprises,in_progress,medium,Notify account manager,2025-11-04
+508167d0-1338-446d-bcfd-4737447e3f1f,QA,Performance  testing  for  export  functionality,in_progress,low,Add to test queue,2025-12-24
+df83dcad-da6a-4503-9623-91bcbb3c0f6b,Project Management,DEPENDENCY TRACKING UPDATE NEEDED,submitted,critical,Review timeline,2025-10-19
+bd2aa37b-4233-486f-a83c-e7670e95258b,HR,SALARY REVIEW REQUIRED FOR SALES REPRESENTATIVE POSITION,in_progress,high,Assign to HR specialist,2025-11-07
+806577c1-cabd-404f-868c-46095d36100d,HR,Need  to  conduct  exit  interview  for  departing  employee,in_progress,medium,Review request,2025-10-23
+d5b5c639-7c83-4a78-8204-b6f36d28e7b0,HR,Requesting sabbatical leave for 3 months,approval,high,Schedule interview,2025-10-11
+f8891dfc-6d06-4918-ac7f-3a55f418cfc1,HR,NEED TO UPDATE BENEFITS ENROLLMENT FOR ROBERT WILSON,approval,high,Schedule interview,2025-10-07
+b6aebd9f-35b3-4b6d-a7d5-3529811abe90,Development,  Feature request for export functionality in Analytics Platform  ,approval,medium,Schedule code review,2025-10-30
+5127ced4-c785-46f7-a4db-04b6ad0a4500,Finance,Credit  note  processing  for  order  #16708,review,medium,Generate report,2025-12-13
+0d1d0d60-21a2-46c5-b6a2-f9e6a92b4b4f,Sales,competitor analysis for cloud services,submitted,critical,Create proposal,2025-11-25
+aa66cedb-454e-4edf-a242-cab1d9b20d4f,Project Management,VENDOR COORDINATION FOR PROJECT ALPHA,in_progress,critical,Review timeline,2025-12-27
+62eda382-8848-4944-a35b-ad2899518fb7,Sales,TRADE SHOW REGISTRATION FOR TECHCONF 2024,submitted,medium,Notify account manager,2025-12-05
+f49df56a-cbf0-498e-9a72-fbd50f2a4b68,Development,Third-party library update required,in_progress,low,Assign to dev team,2025-11-10
+5595c612-d5b8-4a18-a452-6cca0c673b81,QA,regression testing for release 4.4.2,approval,medium,Update test plan,2025-10-23
+5af95602-2994-49f4-94aa-b7168fe8a911,Finance,COST CENTER CREATION FOR NEW PROJECT,review,medium,Review budget,2025-10-26
+0b8fe112-b1c1-4418-a4ff-3a38480b7959,H R,Remote work policy exception request,in_progress,medium,Schedule interview,2025-12-13
+b09c539b-4d17-4cf9-b6ea-e9725d4c22a4,Development,Deployment  request  for  staging  environment,completed,high,Create JIRA ticket,2025-11-09
+d262fe53-02a0-4a6d-90d6-2050dd7a6549,QA,quality metrics report generation,in_progress,critical,Assign to QA lead,2025-11-09
+836925ee-6c40-4cc3-9b16-2bade671f441,Sales,contract renewal for acme corp,submitted,medium,Create proposal,2025-12-01
+002ca5b6-315f-4b01-8ef8-bd1da000020b,qa,Performance testing for multi-language support,in_progress,critical,Assign to QA lead,2025-12-01
+41e7c3de-c642-4eee-bad2-2ed12280518c,Development,Database migration needed for user_sessions,completed,critical,Create JIRA ticket,2025-10-07
+866d4883-7b3d-488e-88f5-4431c1a2c325,Project Management,Timeline extension request,submitted,low,Update project plan,2025-10-07
+59278c8b-3038-4988-acca-8b836bb6cef0,Sales,Lost deal analysis for Global Industries,review,low,Notify account manager,2025-12-30
+11c4c037-c442-46be-836b-37e54f30a576,Project Management,Project timeline update for Migration 2024,submitted,critical,Schedule meeting,2025-11-21
+2bc0fbae-9959-49b2-82b5-8752183a3fa0,QA,api testing for /api/v1/users,review,critical,Add to test queue,2025-12-17
+377da9be-e8d2-4779-b49e-0b1822f5f99b,QA,Performance testing for export functionality,submitted,medium,Create test case,2025-12-16
+51d8bc2b-50bf-415d-9205-86f355743665,Sales,New lead follow-up required for TechStart Inc,in_progress,low,Schedule follow-up,2025-10-17
+078bcb4c-28ab-400e-9652-292777c8e228,Finance,Travel expense claim for client meeting in NYC,in_progress,high,Route to accounts payable,2025-12-14
+1e9d13b4-b3c7-470f-99ad-41c33e9a757f,Project Management,timeline extension request,review,medium,Update project plan,2025-12-24
+4b3996ee-05d1-4aef-a18c-c0e0c04d0197,Finance,Cost center creation for new project,completed,high,Process payment,2025-11-12
+789eb8a6-f133-4888-8a8f-36866c4a703d,Finance,Vendor payment verification needed,review,medium,Route to accounts payable,2025-12-11
+7bc514df-7bea-41a1-bb92-22f8934fd5ef,QA,Accessibility testing required,submitted,medium,Assign to QA lead,2025-10-15
+5b35a8bc-4ac3-4288-af16-c7636b26bf1d,hr,NEED TO PROCESS TERMINATION FOR SARAH WILLIAMS,review,critical,Review request,2025-10-22
+e6783c64-ffd6-42f8-b795-79825fca36f7,QA,Test case creation for batch processing,completed,medium,Update test plan,2025-12-07
+84e69742-e300-401a-a4f0-aab635aa1008,Sales,Proposal needed for Digital Dynamics deal,completed,low,Notify account manager,2025-10-09
+ea5288ad-552a-4255-801f-cabb00d4c56f,Development,Security patch required for CVE-2024-1234,in_progress,low,Create JIRA ticket,2026-01-02
+74061a55-41ba-47b5-957b-5eb5cf8107cd,HR,Emergency contact update for Lisa Anderson,submitted,low,Process application,2025-12-11
+7be0d6af-3a6b-4d5a-b989-b039ded4a711,Sales,Discount approval for CloudFirst deal,review,high,Notify account manager,2025-12-27
+b43d31c9-6f24-42ba-b6b9-e6423d6bb4be,HR,Update  job  description  for  QA  Engineer  opening,submitted,medium,Process application,2025-11-24
+b11e4cfc-c707-4dd6-98a1-c92bf76c79b8,HR,Overtime approval needed for Engineering team,in_progress,medium,Review request,2025-10-14
+6ae597ec-f91a-4482-a610-800f1c0d50d1,QA,Load  testing  for  backend  service,approval,low,Schedule testing,2025-11-03
+e7c7fdc4-120a-496e-bc8e-023c7a0cad76,QA,Bug triage meeting scheduling,approval,low,Assign to QA lead,2025-10-24
+6d67eec6-3f40-4674-8c6b-ea1c839cb757,Development,Technical debt cleanup in notifications,approval,medium,Create JIRA ticket,2025-10-23
+6de379b4-54ed-4287-8cfb-7531310dd741,Finance,Capital expenditure approval for office equipment,submitted,high,Review budget,2025-11-28
+9aace82e-bf56-4cb2-8668-0798ca0ebd95,Development,  New microservice setup for payment gateway  ,in_progress,medium,Create JIRA ticket,2025-10-22
+157ee9f0-8b42-4ebf-ba85-287e34ba87cd,QA,Exploratory testing for new feature,submitted,low,Schedule testing,2025-10-27
+ae72c381-da81-42fd-850d-c1b958f4646c,H.R.,I need to schedule interviews for the Finance Analyst position,approval,low,Review request,2025-11-03
+0fffe4fa-5f4a-432c-9c19-6f28f232c9cb,Project Management,Vendor coordination for Platform Upgrade,completed,high,Review timeline,2025-11-16
+eab06c56-defd-41fd-ad97-0b0ea891667f,QA,Test coverage analysis for user-profile,submitted,medium,Assign to QA lead,2025-10-06
+811a77fb-8269-4468-9ac1-3caaf9dd60e0,Finance,Invoice dispute with vendor GlobalSupply,approval,critical,Review budget,2025-10-11
+f75e9ee4-4e4a-418d-aabb-eaaa5eac339e,Project Management,Change management for new workflow implementation,completed,low,Review timeline,2025-12-12
+a4d1940e-7671-4bb3-b136-17cc08c807ca,HR,Employee  referral  bonus  claim  for  David  Brown,approval,low,Review request,2025-11-24
+05f75f85-f411-4603-8980-15f4ca013ac2,Development,Performance optimization needed for backend service,approval,high,Investigate issue,2025-12-21
+c2d91d38-3f3a-4fd3-8a07-e95ad174ba8d,QA,  Regression testing for release 2.6.7  ,completed,critical,Schedule testing,2025-11-25
+e25b474b-a590-4887-9905-0ed9ff7edabe,Sales,DEMO SCHEDULING WITH ACME CORP,in_progress,medium,Notify account manager,2025-12-26
+ea675d1e-7ac2-4a98-9fad-04bc2c759750,Project Management,Sprint planning for Operations team,in_progress,low,Review timeline,2025-10-09
+7a6949e2-fd97-4f49-965b-5656a90103ab,Finance,Budget approval needed for Q2 Finance expenses,review,critical,Process payment,2025-12-29
+3f0d43e0-c07e-41d4-9351-f50cee18055a,Project Management,Timeline extension request,in_progress,medium,Schedule meeting,2025-10-10
+8a8a701f-4856-45f9-8db3-cd77918d6813,DEVELOPMENT,Infrastructure upgrade for backend service,approval,low,Schedule code review,2025-11-17
+65778f8c-6cfa-41aa-b6ac-69933346f40d,Development,Code  review  needed  for  PR  #943,completed,low,Schedule code review,2025-11-29
+b5233e06-39df-41ec-a567-e46a4399b3a9,Project Management,  Project status report required  ,approval,high,Schedule meeting,2025-11-18
+94f1e8db-140d-4d5e-ad9e-ff05ee4cdf20,Finance,Payroll adjustment for Lisa Anderson,in_progress,critical,Review budget,2025-12-06
+1aa09242-abcb-44d6-975e-19d639549e8b,HR,Need to conduct exit interview for departing employee,submitted,critical,Schedule interview,2025-11-19
+9c9d4b94-994c-4dd3-8cab-82613379882a,Sales,LOST DEAL ANALYSIS FOR INNOVATION LABS,submitted,high,Notify account manager,2025-12-16
+d267fd92-f406-40dc-b648-f20f1f68b514,QA,Exploratory testing for new feature,submitted,low,Schedule testing,2025-10-17
+3951dd7d-c9ae-4b22-be31-cca327c81749,Project Management,  Sprint planning for Engineering team  ,submitted,high,Send status update,2025-10-16
+11540bba-11b9-4dd8-9291-31d3de310593,Finance,Expense report submission for training,submitted,low,Process payment,2025-12-14
+b12dd428-2c3f-4d23-92eb-307d6ea359a5,HR,Need to process termination for Jane Doe,completed,medium,Process application,2025-11-25
+584d634d-4ed0-412f-a6b3-db9b5091bda9,Finance,Capital expenditure approval for office equipment,in_progress,low,Send for approval,2025-12-14
+9d0224ec-2fe1-48ef-b9ca-d2a6e2553dde,Project Management,  Retrospective scheduling for sprint 19  ,review,medium,Assign resources,2025-11-02
+4f51d41b-9f9b-4c20-8b6c-f56a44525a4a,QA,Test environment setup needed,in_progress,low,Update test plan,2025-11-10
+37474993-4286-4813-b84b-e5d158b7d4c0,Development,Hotfix deployment for production issue,completed,low,Assign to dev team,2026-01-04
+98835d8b-a4f3-4a1b-8d7d-3aed2387b055,HR,NEED TO PROCESS ONBOARDING FOR NEW ACCOUNT MANAGER,approval,medium,Review request,2025-12-01
+d985775b-7e6e-480d-9ff7-dae08c650899,HR,Requesting  sabbatical  leave  for  3  months,approval,critical,Route to HR manager,2025-12-05
+a1ec6906-0396-456e-9b30-bdc836b8222b,HR,Requesting sabbatical leave for 3 months,submitted,medium,Review request,2025-12-04
+78354c04-db96-4930-a608-3d6b6f653e70,HR,overtime approval needed for engineering team,completed,high,Review request,2025-10-18
+a2305579-68e7-49c8-83b0-f3af648481b5,Sales,Demo scheduling with TechStart Inc,review,medium,Schedule follow-up,2025-11-24
+ad594211-faca-4acf-af44-5685a7615040,Finance,Need financial audit for QA department,submitted,high,Route to accounts payable,2025-12-12
+5e63a7ea-39ac-41f4-af02-254fd75e82ae,Project Management,Cross-team coordination meeting,completed,medium,Review timeline,2025-11-18
+a04f868a-eb41-4e9f-be8c-eaaa0f010dad,Project Management,  Stakeholder meeting scheduling  ,completed,high,Send status update,2025-12-18
+38c09ce8-a40b-4bb2-8914-f794d0b0d0da,QA,Bug triage meeting scheduling,review,high,Add to test queue,2025-10-08
+347a19a8-2649-4864-ad1a-f4372c84bf71,Project Management,project escalation to management,in_progress,critical,Review timeline,2025-12-25
+797328a5-6cd3-4b5d-a692-5ec638ec3812,Development,Documentation update for REST API v2,review,high,Create JIRA ticket,2025-11-24
+a42de04e-2ef3-43c0-9e29-083053f38603,Development,Feature request for real-time sync in Cloud Dashboard,approval,low,Deploy to staging,2025-11-02
+96ff707e-f544-4735-8e57-7ff2689ceeca,H.R.,employee referral bonus claim for david brown,review,medium,Schedule interview,2025-12-11
+65f889eb-60e3-4585-affb-d23d28236a56,Qa,  Quality metrics report generation  ,in_progress,low,Schedule testing,2025-10-07
+36569836-f47b-4628-a2be-f33cee81703d,QA,User acceptance testing coordination,in_progress,critical,Schedule testing,2026-01-02
+0d6f283f-fd60-43a7-be25-8dd599b94c1c,QA,Load testing for backend service,in_progress,high,Add to test queue,2025-10-23
+aca1c944-bbd2-445d-8f4c-3c61a702136e,Finance,Petty cash replenishment request,approval,critical,Review budget,2025-10-17
+501986fb-f108-4770-85af-c2ddfb04505d,Finance,BUDGET APPROVAL NEEDED FOR Q1 SALES EXPENSES,in_progress,high,Generate report,2025-10-29
+d73b1a6d-f263-487b-b897-eda22017a6ef,Finance,Process invoice #34859 from vendor TechCorp,completed,critical,Review budget,2025-12-08
+c5b6e39a-1563-4928-9223-aa75faebc44c,Sales,Sales forecast update for Q3,completed,critical,Schedule follow-up,2025-12-27
+5e239baa-f9a2-4244-ac71-c31b841d0c59,Finance,Purchase order creation for office equipment,in_progress,low,Generate report,2025-12-15
+c6d2c781-2685-43c2-855d-43b40fc21a88,Project Management,Resource allocation needed for Platform Upgrade,submitted,high,Assign resources,2025-11-08
+0d5b34f4-3072-44b0-b843-1b0ee7a87960,Project Management,Change management for new workflow implementation,completed,low,Schedule meeting,2025-11-19
+02f5f2f5-1133-4667-980d-62df9fded90e,Project Management,Stakeholder meeting scheduling,approval,medium,Assign resources,2025-11-13
+6698f230-a042-4deb-a327-4432d3459ac6,HR,Overtime approval needed for Product team,completed,critical,Process application,2025-10-14
+904c7b01-4f51-4ca7-ae98-21fef9ddbdfe,HR,Need to process termination for Mike Johnson,review,low,Review request,2025-12-04
+4d5b06ae-9fc3-44af-9072-a72c370f2472,Sales,Discount  approval  for  CloudFirst  deal,in_progress,medium,Update CRM,2025-10-06
+43ebfaf3-9c9f-4df7-a61d-7ac1706b2dad,HR,requesting sabbatical leave for 3 months,submitted,medium,Route to HR manager,2025-11-23
+e6869ed1-bb41-4b30-ac8a-98e81b8a0803,HR,Employee referral bonus claim for Jane Doe,review,low,Schedule interview,2025-11-14
+27a31726-599c-4236-a5ef-163f13a5d145,Project Management,Risk assessment for Initiative Beta,review,medium,Send status update,2026-01-02
+076faa1e-03ff-4a73-a5dc-a752812a283f,Sales,Territory reassignment request,submitted,high,Schedule follow-up,2025-10-24
+3658fe2b-f87e-4230-ab5c-b81daf9569c5,HR,  I need to schedule interviews for the Product Manager position  ,in_progress,high,Assign to HR specialist,2025-10-17
+c7ae96d7-97b7-429a-a0bb-060c9f305c87,Project Management,scope change request for project alpha,in_progress,critical,Assign resources,2025-12-01
+4dada98f-c522-45d1-8af5-abb21faa6f3b,Sales,  Demo scheduling with FutureTech  ,in_progress,low,Create proposal,2025-12-31
+16d19701-1e45-4200-953c-164ffef4d49c,Finance,Budget  reallocation  from  Sales  to  HR,approval,high,Send for approval,2025-10-20
+691a70a9-da56-4338-b8b6-4ac5272a19c7,QA,Integration testing for auth and payments,completed,low,Assign to QA lead,2025-11-24
+1eee0fde-f848-4033-9b19-868da5cc01aa,Development,Login  page  not  loading  on  Edge,review,medium,Investigate issue,2025-10-09
+4c12707d-177b-4628-b131-a3d1617be904,HR,Emergency contact update for James Taylor,in_progress,medium,Process application,2025-10-08
+7379fc9b-d07a-4ac0-83a9-cf24201395b6,Finance,Tax documentation required for 2024 filing,completed,medium,Send for approval,2025-11-25
+8c6ff23d-bbac-4e1d-a26b-872410683594,QA,Test coverage analysis for payment,approval,critical,Create test case,2025-11-09
+232dfd6b-1da7-425f-b4dc-b5b589c5cb42,Project Management,CROSS-TEAM COORDINATION MEETING,in_progress,high,Send status update,2025-11-12
+3ed2d579-32b2-4043-ab57-0601f03ea27c,Development,Feature request for multi-language support in API Gateway,completed,critical,Assign to dev team,2025-11-04
+61fc0cc6-77e3-406d-8597-fef493d3b311,sales,Customer onboarding for NextLevel Enterprises,completed,medium,Update CRM,2025-10-23
+76f2d6dd-4ce2-40ac-8aa2-1da8ee7a8603,Finance,budget reallocation from development to finance,in_progress,high,Route to accounts payable,2025-12-20
+0a1571e7-7bc6-47fd-bce5-e5387c6d8cd0,Finance,Purchase order creation for office equipment,completed,low,Send for approval,2025-12-27
+3136a79b-5739-4d94-afc7-d2f50d9a3f25,Q.A.,integration testing for auth and payments,approval,critical,Update test plan,2025-11-05
+1a7fead2-f374-4cb9-9657-480cb6f5a545,QA,Quality metrics report generation,in_progress,critical,Update test plan,2025-12-15
+ac09605b-7846-4a71-a475-d73e1e85680d,QA,Smoke  testing  for  hotfix,approval,medium,Add to test queue,2025-11-10
+2fbe3c4c-fd27-4d21-bc01-500f1affd338,Finance,Payment processing for vendor NextGen Systems,completed,critical,Route to accounts payable,2025-11-17
+796b1ae6-cfd6-49b2-9352-fe130b8ca88a,Project Management,retrospective scheduling for sprint 10,approval,high,Send status update,2025-11-28
+d8f1fa29-675f-4ec5-8f96-63c7d6ada497,QA,bug report: incorrect calculations,review,low,Update test plan,2025-12-01
+096638b5-3cc8-4a36-a408-67366d492e96,HR,Need to update benefits enrollment for John Smith,review,high,Process application,2025-11-25
+de4d0874-a38b-43ff-a732-6abc9cd4938d,Sales,Customer complaint escalation from Innovation Labs,in_progress,low,Notify account manager,2025-11-20
+6a3d536b-2929-40ed-9d01-a92fb94470bb,Sales,SALES FORECAST UPDATE FOR Q2,approval,medium,Notify account manager,2025-12-11
+78b5a545-a603-4236-90b4-522d5699a844,HR,Need to process onboarding for new Data Analyst,completed,medium,Route to HR manager,2025-12-25
+58467c82-5eda-4360-8381-3b2cde4f4ede,Sales,Pipeline review meeting setup,in_progress,high,Schedule follow-up,2025-12-16
+77c625b2-62f5-4ff6-bc3b-ad89ad83f6f2,Development,Critical bug in payment causing timeout errors,in_progress,high,Schedule code review,2025-11-01
+febf3156-107d-449f-b6b7-8458c1632c46,Development,Login  page  not  loading  on  Firefox,approval,critical,Investigate issue,2026-01-02
+03ce485f-5c87-4815-86ea-81c0c4078d14,HR,EMPLOYEE REFERRAL BONUS CLAIM FOR JOHN SMITH,submitted,critical,Route to HR manager,2026-01-03
+7675a2ff-6fdd-44b1-9486-1a4a4a66e1b9,HR,Remote work policy exception request,approval,medium,Assign to HR specialist,2026-01-03
+6a0befa0-d61e-4967-9c53-d41f2c26b4d2,Development,Hotfix deployment for production issue,review,medium,Assign to dev team,2025-12-22
+8dde2bce-9fc7-43d3-84af-6fc9a1a7192e,HR,PERFORMANCE REVIEW REQUIRED FOR DAVID BROWN,completed,low,Assign to HR specialist,2025-12-04
+3185dd67-d85b-487e-ac8e-180da6a983a1,HR,Training request for Azure certification,approval,high,Route to HR manager,2025-10-15
+fe606bc0-42ef-474d-b8f7-852f9b85bc9d,Sales,  Partner registration for Channel Partner XYZ  ,submitted,critical,Notify account manager,2025-10-22
+ef1b41e7-204b-4240-b714-7df5c6ee59e6,Sales,Competitor analysis for cloud services,review,high,Schedule follow-up,2025-11-09
+7bd2ad72-1708-4ae0-bf44-e190926b2144,Finance,  Credit note processing for order #39910  ,review,medium,Route to accounts payable,2025-12-09
+50565e59-143a-4b00-ab62-8907902247fb,HR,  Remote work policy exception request  ,submitted,low,Process application,2025-12-28
+9760b4eb-1178-4ea1-8fbd-b1814ce784a0,Development,MEMORY LEAK DETECTED IN PAYMENT GATEWAY,review,medium,Schedule code review,2025-12-05
+f0dc89a0-9fc8-4ab3-add5-6b9bb11aa6c1,Finance,  Credit note processing for order #97317  ,submitted,critical,Process payment,2025-11-26
+8f86d837-5e26-4cb7-9e2a-a984f634382a,Sales,Customer complaint escalation from CloudFirst,in_progress,low,Update CRM,2025-10-08
+9f37f7d9-b054-4403-9bee-476bc708ab8b,Sales,  Demo scheduling with FutureTech  ,in_progress,high,Schedule follow-up,2025-12-26
+2185a81c-a7a6-4de2-985c-27e0d9dfbdcb,Development,Refactoring needed in dashboard module,approval,critical,Deploy to staging,2025-10-22
+b615c6f3-99d5-4eec-834f-de6d799f536d,Sales,CUSTOMER COMPLAINT ESCALATION FROM INNOVATION LABS,review,high,Assign to sales rep,2025-12-01
+375b63fa-790c-4657-8dc3-1cf267dadd11,Developement,Database migration needed for user_sessions,in_progress,medium,Schedule code review,2025-11-05
+bc7fde7e-3806-4b31-8afe-5dcefc172710,Development,api integration with payment gateway,review,high,Assign to dev team,2025-12-23
+c161778e-419e-49bd-8f26-5ca395e44c46,Project Management,Dependency tracking update needed,review,medium,Send status update,2025-12-25
+4d07c245-ab46-4da3-963c-f5a4606f70b5,Project Management,Change management for new workflow implementation,review,high,Schedule meeting,2025-11-26
+dac6f743-274e-4aed-8e87-dbd1b891bafe,Finance,Budget approval needed for Q3 Development expenses,in_progress,medium,Route to accounts payable,2025-11-15
+3f870320-744c-40b0-940c-949a1152b0bb,Finance,Tax documentation required for 2023 filing,approval,high,Send for approval,2025-10-14
+d55c5146-3359-4824-979e-d7743acda55a,Finance,purchase order creation for office equipment,submitted,high,Route to accounts payable,2025-12-24
+cc49cc32-a87b-46d3-b2af-d3d8e0237e78,Sales,  Competitor analysis for cloud services  ,in_progress,medium,Assign to sales rep,2025-11-21
+3f118db9-e9b4-4453-97ed-9d38e477d86c,Development,Security patch required for CVE-2024-1234,in_progress,low,Schedule code review,2025-12-05
+9c48458e-feb2-4bf4-98e4-7210dc73685d,HR,Need to update benefits enrollment for Robert Wilson,completed,medium,Route to HR manager,2025-12-16
+5d71ce82-9c3f-4111-995b-a550efdffe70,Project Management,Project closure documentation,completed,high,Send status update,2025-12-02
+e04003ee-3d09-4397-81fc-ccd75db2755d,Development,  Critical bug in authentication causing page crashes  ,completed,low,Create JIRA ticket,2025-11-01
+96827e8b-43be-4b60-babe-f66df9cf844d,Sales,Sales forecast update for Q2,in_progress,low,Create proposal,2025-10-26
+f9ba8f37-318f-482e-b530-3648afe93e40,QA,SMOKE TESTING FOR HOTFIX,submitted,low,Update test plan,2025-11-16
+f8e2fa9a-268f-4d26-b1b0-e6c1e8d1e8dc,project management,vendor coordination for platform upgrade,approval,high,Send status update,2025-11-08
+657bdcbd-d6af-4377-a79b-e59cc85f4706,Project Management,Resource conflict resolution,review,high,Assign resources,2025-10-19
+51548f9d-1857-4122-84db-53b397a9de5a,Development,Feature request for batch processing in Enterprise Suite,submitted,critical,Deploy to staging,2025-11-15
+b05ddf9e-34fb-4b7f-b436-59bd76de97f2,Project Management,  Change management for new workflow implementation  ,submitted,high,Review timeline,2025-10-07
+ddebbc05-8b4b-4ae5-a27b-a1706480e9eb,QA,Smoke testing for hotfix,submitted,critical,Assign to QA lead,2025-11-05
+96627866-5c65-4b3d-9ff1-c4be0e7cd8e0,QA,load testing for backend service,review,medium,Assign to QA lead,2025-11-08
+81b085dd-fc1c-46b8-a452-4186d66153f7,Development,Third-party library update required,in_progress,low,Assign to dev team,2025-11-12
+e88e8f7e-4477-4978-a021-5cfa50fefe29,QA,Exploratory testing for new feature,in_progress,medium,Create test case,2025-10-20
+9c2501f2-8d6a-461f-940e-e44ecf1cce8f,Finance,vendor payment verification needed,in_progress,low,Route to accounts payable,2025-12-18
+ae1a43eb-2208-4deb-bb7b-b6b542c555c7,Sales,Quote request for API Gateway - quantity 23,in_progress,low,Notify account manager,2025-12-13
+c43fe1c5-82d6-46e5-a6f9-6c7348b82531,QA,User acceptance testing coordination,completed,high,Schedule testing,2025-11-02
+07295265-d65b-4505-8e42-00334bb3ac7e,Sales,quote request for enterprise suite - quantity 34,completed,high,Notify account manager,2025-11-08
+e0a3c73e-69c2-4489-b870-b4dd8307094f,Development,MEMORY LEAK DETECTED IN PAYMENT GATEWAY,review,low,Investigate issue,2025-12-22
+9f0bc24f-b046-438a-bb37-eb8e3a0d2f2b,Development,Third-party library update required,submitted,medium,Schedule code review,2025-11-28
+adec21e5-3335-4382-b63f-dee17d6d8263,QA,quality metrics report generation,in_progress,medium,Add to test queue,2025-12-01
+f21f2872-5d07-4558-bcb1-8abdeb34a60d,Finance,Petty cash replenishment request,in_progress,high,Process payment,2025-12-30
+40ae3cf8-e98f-4759-afa1-577fdc814aba,Finance,Credit note processing for order #75529,submitted,high,Route to accounts payable,2025-11-03
+00a5a344-0b97-4e5d-bea4-21d1d6d22060,HR,Employee referral bonus claim for John Smith,submitted,critical,Process application,2025-12-23
+9b697a78-cd05-4476-9b19-a8d893869a74,HR,Request for leave from 2025-12-13 to 2026-01-02,in_progress,critical,Schedule interview,2025-11-09
+437a5761-c26c-4a7c-b607-3e358474a6d4,SALES,Deal closing assistance for Acme Corp opportunity,approval,high,Update CRM,2025-11-01
+580b0525-0ae2-4f69-b1f1-4060a83509fa,QA,Accessibility testing required,review,high,Assign to QA lead,2025-10-08
+4a14c588-b536-4b6c-95b4-4abe88d9a1e3,Project Management,  Budget tracking for Project Alpha  ,review,high,Assign resources,2025-11-02
+bc56693c-198b-4c74-b653-85bca0ad74e9,Project Management,vendor coordination for migration 2024,approval,critical,Review timeline,2025-12-27
+c23b1a54-6bd6-4b9a-ba45-10bb34006357,Sales,TRADE SHOW REGISTRATION FOR TECHCONF 2024,in_progress,medium,Create proposal,2025-11-21
+ad9be65b-be90-4acb-ba56-c48474812133,Development,Refactoring needed in reports module,completed,low,Investigate issue,2025-12-11
+19e930b7-ee4a-4342-9fdc-b0735369e957,Development,  Login page not loading on Firefox  ,submitted,high,Schedule code review,2025-12-06
+cac92a0b-7fb5-40b8-a34f-d3c0fd5828c2,project management,Budget tracking for Initiative Beta,approval,critical,Assign resources,2025-12-15
+fcfe57ea-70e5-4842-ad83-a725a2ad2e74,Development,feature request for batch processing in cloud dashboard,in_progress,high,Deploy to staging,2025-11-18
+afafff49-e902-402b-9ee2-8f53a25648d7,Project Management,Sprint planning for Marketing team,review,medium,Assign resources,2025-12-28
+64394802-6499-4b6d-ac4b-4813205f64bd,Saless,Lost  deal  analysis  for  Digital  Dynamics,in_progress,low,Notify account manager,2025-10-23
+44edc463-c1d0-4fb0-a4b7-505d64020c2b,FINANCE,QUARTERLY BUDGET REVIEW FOR QA,submitted,low,Review budget,2025-10-16
+878e3e45-95cb-47cc-ba8e-0a89ed8b256e,HR,  We need to hire a Finance Analyst for the Sales team  ,in_progress,high,Assign to HR specialist,2025-10-22
+20ce270a-71ba-4465-90fd-195d6c5d3778,Finance,Invoice dispute with vendor NextGen Systems,completed,high,Review budget,2025-11-12
+44ab3a13-bbba-469d-b19e-c4c6395c4200,Project Management,Cross-team coordination meeting,in_progress,critical,Schedule meeting,2025-10-09
+7d6e57b1-4a2a-4dbc-ae6d-a7c5b641fe60,HR,Overtime approval needed for Research team,approval,critical,Route to HR manager,2025-11-21
+51afcc57-f3e5-4c60-99b0-bc8a1f5da983,Sales,RFP response preparation for Global Industries,approval,medium,Create proposal,2025-12-24
+b59e3791-6739-4144-9026-102ba6e276ec,Project Management,Project timeline update for Digital Transformation,review,critical,Update project plan,2025-10-08
+c61dd446-c790-45dd-b209-be4bba2f738e,QA,  Bug report: data not loading  ,submitted,low,Schedule testing,2025-10-08
+7cc40be7-e5c8-4be9-b5c3-53276591e058,HR,REQUESTING SABBATICAL LEAVE FOR 3 MONTHS,approval,high,Assign to HR specialist,2025-12-03
+13da743a-3c78-471e-aebe-0ab5b36b730a,HR,TEAM BUILDING EVENT PLANNING FOR SALES DEPARTMENT,in_progress,high,Schedule interview,2025-11-21
+a0040489-dd0b-4163-a636-5f1650b219ee,Sales,Customer complaint escalation from CloudFirst,in_progress,critical,Schedule follow-up,2025-12-05
+e066f27b-ca41-4687-971d-bccf4b96127e,Finance,foreign currency payment processing,completed,low,Send for approval,2025-12-15
+7619603d-a568-4836-834f-9c7725602f32,Sales,Demo scheduling with TechStart Inc,submitted,low,Notify account manager,2025-11-07
+4660b9b3-947c-4394-b516-58a9ae0dc78f,Finance,Budget reallocation from Sales to Sales,approval,high,Process payment,2025-11-05
+cfc0cbe3-b656-4eda-8475-77e6d95c7da9,Development,  Critical bug in notifications causing page crashes  ,in_progress,critical,Deploy to staging,2025-12-31
+dabd0c05-4d4c-497d-bf15-9cedf1829f98,Project Management,PROJECT CLOSURE DOCUMENTATION,approval,low,Update project plan,2025-12-19
+22d2f222-7712-4c50-8789-05735411625c,HR,Employee referral bonus claim for Jane Doe,completed,critical,Route to HR manager,2025-11-29
+e3407430-69db-40eb-87e9-d6fc3b3b2d7c,Sales,  Upsell opportunity identified at DataDriven Co  ,submitted,high,Assign to sales rep,2025-11-24
+19abbad6-47c3-4b1b-a172-409e10d8fd17,Finance,Capital expenditure approval for office equipment,submitted,high,Review budget,2025-12-10
+0ad3145d-23ea-47da-ad8c-03f93b841c7a,Project Management,  Sprint planning for Engineering team  ,in_progress,high,Schedule meeting,2025-12-23
+0333ab59-2103-42ad-9a11-7a7f88a8101a,Sales,RFP response preparation for CloudFirst,in_progress,low,Update CRM,2025-10-28
+f557b020-c12c-4de2-b2e8-9b192b796bbe,Developement,API integration with payment gateway,submitted,low,Deploy to staging,2025-12-27
+ce26ba16-b868-4110-9e6e-200049c14307,HR,TRAINING REQUEST FOR PYTHON CERTIFICATION,approval,high,Route to HR manager,2025-11-24
+a88e4962-0641-488d-8019-11abe2f6f3d5,,Change management for new workflow implementation,submitted,high,Assign resources,2025-10-08
+93b1039e-746c-4559-ba34-c7f049800c74,Project Management,Project escalation to management,submitted,medium,Update project plan,2025-10-11
+38e361c2-7e64-4848-95a9-4f4caea0173f,Finance,Travel expense claim for client meeting in NYC,completed,high,Review budget,2025-11-19
+c69caec0-c5dd-49ac-9ab2-6150bc8d5377,Sales,Demo scheduling with CloudFirst,submitted,low,Update CRM,2025-11-02
+22e09c51-a280-4d5a-a859-a10e996a3b45,Development,login page not loading on edge,completed,high,Schedule code review,2026-01-04
+3c07ec6d-f984-483f-86e0-ca6fdf6ebc5d,QA,Smoke testing for hotfix,in_progress,high,Create test case,2025-10-31
+31e598dd-f238-41b5-a102-6a6a824a102b,Finance,Payment processing for vendor DataPro Solutions,approval,medium,Process payment,2025-11-19
+0a86e0cb-21be-473d-969b-b5dcfebcc577,QA,Performance testing for real-time sync,in_progress,critical,Update test plan,2025-10-06
+3650e887-cc33-4e45-9e7b-3b5ac9b5a9f7,Project Management,Project closure documentation,approval,high,Schedule meeting,2025-12-02
+645c2d19-7dac-448f-a205-cbfcb8472e19,HR,Remote work policy exception request,submitted,high,Process application,2025-12-10
+5d5e90ae-f967-4c00-9f18-0b932c587687,Development,Deployment request for staging environment,approval,high,Deploy to staging,2025-11-10
+137c0489-ee40-4056-b085-fed77c1c5685,,technical debt cleanup in search,completed,medium,Investigate issue,2025-11-25
+30cce481-b7e4-4490-9c39-6d30bb2e18c4,Dev,Performance optimization needed for backend service,completed,critical,Schedule code review,2025-10-06
+a6eb4cbe-7e7a-49db-b6c1-e88cab6f999b,HR,BACKGROUND CHECK NEEDED FOR NEW HIRE,review,critical,Assign to HR specialist,2025-12-05
+e6632c51-0458-40ee-a8f1-f13127ddb43e,Developement,New microservice setup for payment gateway,review,low,Investigate issue,2025-12-04
+f490177b-cd2b-4f2d-92e9-b3d8868ca8f2,Development,FEATURE REQUEST FOR BATCH PROCESSING IN API GATEWAY,approval,critical,Deploy to staging,2025-12-01
+f20e6cd1-c7f7-40b5-a39a-14540d4e1327,Sales,Upsell  opportunity  identified  at  Digital  Dynamics,completed,medium,Assign to sales rep,2025-12-15
+53d01569-4fdc-4a01-8622-f5b244983c9b,Project Management,Scope  change  request  for  Platform  Upgrade,submitted,critical,Assign resources,2025-11-14
+d3fc4bd9-7376-47fc-955f-9e76715ad050,Sales,Demo scheduling with Global Industries,review,medium,Schedule follow-up,2025-11-04
+c874ab00-3f8e-4560-b3c3-fc31729ea035,QA,automation script needed for regression,review,critical,Add to test queue,2025-11-23
+cd7a72bf-e919-41a7-89f6-88e3cccff134,Finance,Cost center creation for new project,review,medium,Route to accounts payable,2026-01-03
+4b4111cc-a890-42c2-afd0-366923410570,Project Management,Dependency tracking update needed,in_progress,medium,Send status update,2025-10-16
+d07ff252-f94d-4648-a5f7-a1b08cdb9270,Development,Third-party library update required,approval,critical,Create JIRA ticket,2025-11-14
+c50a3e18-f486-4323-8d16-030304eb4393,Finance,  Monthly financial report generation  ,completed,critical,Generate report,2025-10-19
+101c4f4c-1271-47dc-b86f-1cab27e6d437,Project Management,Timeline extension request,in_progress,high,Update project plan,2025-10-14
+13881ea8-7fbc-4bbc-a886-af0b4db24796,FINANCE,TAX DOCUMENTATION REQUIRED FOR 2024 FILING,submitted,critical,Review budget,2025-12-30
+08f9a993-e9b0-4450-bd72-0b14478dcf42,HR,  Overtime approval needed for Operations team  ,approval,medium,Process application,2025-11-14
+c77026d3-2a54-49d7-a4a1-3a2418db586b,Proj Mgmt,Project  closure  documentation,in_progress,low,Schedule meeting,2025-12-17
+a56e144d-91a0-4fcf-931f-faf35ab3938c,HR,I need to schedule interviews for the Software Engineer position,completed,high,Route to HR manager,2025-10-15
+2aaa730e-5c74-4224-8c77-36eb3fce0907,Financ,  Expense report submission for training  ,review,critical,Review budget,2025-12-27
+09fd1da4-dcf4-4b28-9e58-6d6beb810974,Project Management,Project closure documentation,in_progress,low,Review timeline,2025-11-15
+15c3e82a-4065-43c3-9087-5d2f0063ea50,QA,Regression testing for release 2.5.4,review,high,Create test case,2025-11-26
+8cd0f200-0cce-4efd-97aa-957451859682,Development,Code review needed for PR #329,in_progress,critical,Assign to dev team,2025-10-20
+7152331b-b3d3-4506-872e-8c8ff342b443,Sales,RFP response preparation for Global Industries,completed,medium,Schedule follow-up,2025-12-04
+8560234d-65d1-497d-96fa-c86fd0dc2dcd,Project Management,change management for new workflow implementation,review,high,Review timeline,2025-12-14
+fb0a4432-6024-473a-93bf-fd09691eb338,Sales,Customer onboarding for FutureTech,submitted,medium,Assign to sales rep,2025-10-08
+eb96c69c-8222-48b7-a450-601f1df0b247,HR,Update  job  description  for  Data  Analyst  opening,in_progress,low,Route to HR manager,2025-11-30
+cdd2a4c4-43f2-47af-9de0-d8be3b5a6a7b,Project Management,  Scope change request for Initiative Beta  ,submitted,critical,Assign resources,2025-11-18
+b3992046-a844-4468-9c92-98578aa9b89d,QA,Cross-browser  testing  for  multi-language  support,submitted,low,Update test plan,2025-11-25
+f129b1b3-b716-4cda-827b-4f21cb77dfeb,Finance,Cost center creation for new project,in_progress,medium,Route to accounts payable,2025-12-22
+62815ba2-068b-4ead-9ca8-20ea912442a2,Project Management,  Resource allocation needed for Migration 2024  ,completed,medium,Send status update,2025-12-07
+ab50e0d7-cbba-40c3-961a-5af3520f5e89,Finance,Monthly financial report generation,approval,high,Send for approval,2025-11-14
+6a7976a3-d4f5-44db-abbe-3ab2addfe489,Project Management,Change management for new workflow implementation,submitted,critical,Update project plan,2025-11-28
+90451e0e-a8f9-4d1f-bf98-355c0a67c336,Project Management,Timeline extension request,submitted,low,Send status update,2025-11-11
+587000bf-fcf7-4550-88ba-e72cbfb52c9a,Finance,travel expense claim for client meeting in nyc,submitted,low,Process payment,2025-10-14
+a7bf7922-09e1-4570-83ff-d89bfd5d52b8,,Memory leak detected in payment gateway,submitted,medium,Assign to dev team,2025-11-12
+29dee593-580f-40df-ba67-96d6b7884b3d,HR,I  need  to  schedule  interviews  for  the  DevOps  Engineer  position,in_progress,critical,Review request,2025-11-30
+8e6b338a-00f4-481b-a3a7-4cfe5cee17ff,Development,security patch required for cve-2024-1234,completed,critical,Investigate issue,2025-12-26
+a72d648e-dbdc-46f9-8c89-46165f83ebbe,Finance,Travel expense claim for client meeting in NYC,completed,critical,Route to accounts payable,2025-10-13
+35b5816f-1c87-4796-a39b-1f90d45a6ee7,Sales,Contract renewal for Innovation Labs,in_progress,high,Assign to sales rep,2025-10-25
+6635a75b-e3a9-42fd-95a6-981c45857d40,Sales,RFP response preparation for SmartBiz,submitted,low,Notify account manager,2025-10-09
+8ac89148-238f-4900-be83-20c7304370c1,hr,Employee referral bonus claim for Jennifer Martinez,review,low,Review request,2025-12-17
+b12d9636-db5e-4325-86a1-0b19ddf27366,Sales,New lead follow-up required for DataDriven Co,submitted,high,Create proposal,2025-11-02
+4361edd2-5796-411a-b6a9-5b6d18c5e7cb,QA,Bug triage meeting scheduling,in_progress,critical,Schedule testing,2025-12-17
+68b1e8dd-1cad-4349-a9aa-4f247c3eae25,Proj Mgmt,Project  closure  documentation,in_progress,medium,Review timeline,2025-10-30
+7a45c25c-49b7-412f-acb1-47ecffd3bead,QA,LOAD TESTING FOR BACKEND SERVICE,approval,medium,Assign to QA lead,2026-01-03
+e76d25d8-0b22-405a-ad9f-f5b673e679ea,QA,Test data preparation for regression,completed,critical,Add to test queue,2025-11-19
+70317e73-ebae-427e-bc43-08f24210d076,Development,new microservice setup for payment gateway,submitted,high,Investigate issue,2025-12-10
+6416cccf-5399-42db-b6db-2131918a5e35,Finance,Vendor  payment  verification  needed,review,high,Send for approval,2025-11-27
+c6579de5-e5e9-4721-80f8-ed9db7c397f5,Finance,Quarterly budget review for QA,completed,medium,Process payment,2025-11-09
+573e8235-481a-4ab9-8ba5-336b6f0eb4a6,HR,Training request for AWS certification,submitted,high,Assign to HR specialist,2025-11-29
+40b14eae-208d-4cdf-acf5-783d3771de84,Project Management,Project closure documentation,completed,low,Schedule meeting,2025-12-09
+66698b0d-ff59-4d5d-b8e0-9dab4df613c6,Finance,Payment processing for vendor ProBusiness,review,medium,Route to accounts payable,2025-10-11
+629f9a5e-3b22-4a17-8995-95ca17a3e535,QA,Accessibility testing required,in_progress,high,Update test plan,2025-10-16
+9c298fe8-a5b0-48b1-968b-e07eadf84ad6,HR,Need to update benefits enrollment for James Taylor,completed,low,Assign to HR specialist,2026-01-03
+28384679-9227-4250-bcbe-bd9edee93437,Development,  New microservice setup for payment gateway  ,in_progress,critical,Assign to dev team,2025-12-09
+556ccf53-ebf1-4c1a-92b3-9069a6fe4f88,Development,Hotfix deployment for production issue,in_progress,critical,Schedule code review,2025-11-19
+82998489-a519-418c-9bd4-a3fdb8b118e2,Finance,Capital expenditure approval for office equipment,submitted,low,Send for approval,2025-10-20
+2a6e4eb1-805a-4090-b34f-773804333082,Development,Critical  bug  in  payment  causing  data  not  loading,approval,critical,Schedule code review,2025-11-15
+a6eeb905-6aa3-4352-8fc6-34a51c01af3d,Development,Hotfix deployment for production issue,completed,high,Deploy to staging,2025-12-13
+c1dcb419-c2f1-4094-a9a3-8fcc9da50308,Finance,Process invoice #10285 from vendor InnovateTech,completed,critical,Process payment,2025-12-12
+ff72749c-e171-4e1c-87b3-736ba0a28339,Sales,Competitor analysis for cloud services,approval,medium,Create proposal,2026-01-04
+8e1eb0b0-ee43-42df-957c-713cbe657432,Development,  Load testing required for batch processing  ,submitted,critical,Schedule code review,2025-11-08
+c028a90b-11c0-4a62-a437-d5cb0397791e,Development,Mobile app crash on iPhone 15 device,submitted,high,Assign to dev team,2025-10-22
+e4bae65d-b006-43b9-ad62-dba345344a81,Development,HOTFIX DEPLOYMENT FOR PRODUCTION ISSUE,review,critical,Deploy to staging,2025-10-07
+2a7e74d3-61b3-43ba-92c3-ac8ea475ca6e,Finance,Payment processing for vendor GlobalSupply,review,high,Generate report,2025-11-29
+55ac8fb8-63f7-477c-91cd-70ddc4f23f48,Q.A.,User acceptance testing coordination,approval,critical,Add to test queue,2025-12-01
+879b137d-bf8c-48dc-9996-3be26f8ea27b,HR,  Salary review required for Sales Representative position  ,submitted,high,Route to HR manager,2025-10-24
+71e76495-2fc1-47b4-9927-859f4ea920fc,hr,NEED TO CONDUCT EXIT INTERVIEW FOR DEPARTING EMPLOYEE,review,low,Review request,2025-10-15
+1c678f4c-fd5d-4260-89ca-af76d6a32c57,Development,technical debt cleanup in user-profile,approval,critical,Deploy to staging,2025-11-09
+1e5b4dc3-fd00-4f52-b787-da5d7ca549b7,Project Management,Scope change request for Migration 2024,completed,critical,Send status update,2025-10-12
+87379c4f-3d5c-489b-baf7-07925f030027,,competitor analysis for cloud services,review,medium,Create proposal,2025-10-15
+66825cdb-6b89-4816-813b-78b34e172aab,Sales,Discount approval for Innovation Labs deal,completed,high,Notify account manager,2025-12-18
+ac7e3bd2-695d-4099-bbf1-89f7386cd20e,Finance,  Quarterly budget review for Finance  ,approval,high,Process payment,2025-12-21
+d3f40a58-7dec-40ea-9336-76c183c9052e,Finance,Petty cash replenishment request,in_progress,high,Process payment,2025-11-25
+9253be8c-4a7d-4690-858a-aa3da0b65fa1,QA,Test environment setup needed,in_progress,critical,Schedule testing,2025-12-06
+4c1e7171-6d75-426d-9265-318f9f94cb09,Finance,Invoice dispute with vendor GlobalSupply,completed,critical,Generate report,2025-11-24
+999b73e4-97c8-4f3f-87ed-58fc5211ccba,Development,mobile app crash on iphone 15 device,approval,medium,Deploy to staging,2025-10-11
+1fb88f8a-008e-4c1e-8aee-0f25b35afd75,Project Management,Resource conflict resolution,approval,high,Review timeline,2025-12-01
+026c1fa3-4906-44c6-9596-c39631b3f72d,Development,Code review needed for PR #740,in_progress,high,Investigate issue,2025-12-31
+c34baae2-5105-45dd-b0ec-70a523b9d38e,Finance,Quarterly budget review for Project Management,completed,low,Review budget,2025-11-06
+f7733584-7dc6-4bf3-8131-32f7111f6b0a,Development,Technical  debt  cleanup  in  search,in_progress,critical,Schedule code review,2025-11-13
+8b12c2ab-3285-49fc-8495-b6730496eb44,Sales,COMPETITOR ANALYSIS FOR CLOUD SERVICES,review,low,Assign to sales rep,2025-12-28
+d39fb295-6e4f-4ff5-8868-2e3f4a67e5df,Development,API integration with payment gateway,completed,high,Assign to dev team,2025-11-26
+76edf6a0-c172-49c4-b077-909f08e1893a,Development,Technical debt cleanup in user-profile,submitted,low,Assign to dev team,2025-12-22
+6eb4e3dd-a7bb-432b-96a5-5ecfa284da90,Finance,  Budget approval needed for Q4 HR expenses  ,completed,critical,Review budget,2025-11-28
+6711f106-318a-4237-9b56-0971509409cb,Sales,upsell opportunity identified at cloudfirst,submitted,high,Update CRM,2025-11-20
+8b60ece5-1970-4243-8ec5-8fe8728b5c90,Finance,payment processing for vendor smartsolutions,approval,low,Process payment,2025-11-09
+d1f43368-a8e4-4b31-8e1f-d172c4671507,QA,API testing for /api/v1/users,completed,high,Create test case,2025-11-03
+7b69345d-9a2f-4b26-88d4-05bbfa8ee08c,Sales,Customer onboarding for CloudFirst,completed,low,Assign to sales rep,2025-11-06
+53c80d5c-78a0-4bf0-b6a0-68b99aa73df2,Development,  Database migration needed for user_sessions  ,completed,medium,Schedule code review,2026-01-01
+3b108c4d-0b61-4684-ba36-02da5a7f66d1,Sales,Discount approval for Innovation Labs deal,completed,low,Assign to sales rep,2025-11-06
+026e45ee-0ec1-41f3-8e05-48c7ff1abca2,QA,Exploratory testing for new feature,in_progress,low,Schedule testing,2025-12-13
+c6de5ef7-3089-42ce-b283-a92eaaa0c17e,Sales,CUSTOMER ONBOARDING FOR DIGITAL DYNAMICS,in_progress,low,Schedule follow-up,2025-10-21
+ea7244b1-3716-4a13-83c3-34d72d776e7e,Qa,Exploratory testing for new feature,in_progress,critical,Schedule testing,2025-10-15
+6ac0be8e-13ad-4778-ae9e-91e06c264287,Finance,Travel  expense  claim  for  client  meeting  in  NYC,completed,low,Generate report,2026-01-02
+7cb845f6-d83b-489c-beea-f23cab0b45f2,Development,code review needed for pr #590,approval,medium,Create JIRA ticket,2025-10-07
+5f3290d1-3b99-4536-bedf-ace94e3b195d,QA,Cross-browser testing for export functionality,review,low,Assign to QA lead,2025-11-09
+f99308c4-4c01-4e40-9528-bf578659e480,Project Management,Dependency tracking update needed,review,medium,Update project plan,2025-10-15
+3a751f81-2366-46c2-9164-88dce4248d05,Project Management,  Project kickoff meeting setup  ,in_progress,medium,Assign resources,2025-10-15
+1cd7815e-dfa2-42de-b3ce-f83945f1c35f,HR,Need to process onboarding for new Sales Representative,completed,medium,Assign to HR specialist,2025-12-17
+35458152-c1bc-45eb-8a5d-fb64f098abc3,QA,Test  case  creation  for  batch  processing,review,critical,Create test case,2025-10-27
+50a3dab8-fc6f-42a4-af7d-6cee877e66f6,Dev,New  microservice  setup  for  payment  gateway,approval,low,Deploy to staging,2025-12-08
+9566720f-e225-47ad-8594-d2ea57bd0f61,QA,Regression testing for release 3.8.4,review,low,Create test case,2025-11-03
+77edddb5-f1df-4bd3-a81c-056dbb3adfc7,Development,Database  migration  needed  for  user_sessions,approval,medium,Create JIRA ticket,2025-11-07
+201140df-6c23-415b-885c-53c3fbf6769c,Hr,medical leave documentation required,completed,medium,Route to HR manager,2025-12-31
+12e15beb-772d-4477-8b47-e55fc736a7f7,Dev,Third-party  library  update  required,review,critical,Create JIRA ticket,2025-10-22
+312154a6-9cdc-4aff-82d9-357a2a2e62b0,Sales,new lead follow-up required for nextlevel enterprises,completed,medium,Update CRM,2025-12-02
+25ba2f73-85ee-4477-bad1-df0bed540c41,Finance,Expense report submission for client entertainment,approval,medium,Send for approval,2025-12-08
+780cd1d7-d98d-449f-a856-30d4c66c5ff0,Project Management,Vendor coordination for Project Alpha,submitted,high,Send status update,2025-12-12
+5a42c487-0ca6-421c-82f1-96a0ec4a229d,QA,Accessibility testing required,approval,low,Update test plan,2025-11-09
+3d5c0c3f-e92c-4c3c-bdd4-01f6058e65f6,Development,Third-party library update required,in_progress,low,Create JIRA ticket,2025-11-21
+db7d1f62-b141-48f5-acf7-c276875bed20,H R,performance review required for sarah williams,approval,low,Process application,2025-12-04
+dacf9076-df97-4823-8234-b0263328bbaa,Development,new microservice setup for payment gateway,submitted,medium,Create JIRA ticket,2025-12-22
+f3588063-f8e1-4b28-9f95-083c32fad355,QA,Test coverage analysis for user-profile,approval,critical,Update test plan,2025-11-30
+2c0899d4-64c0-4513-9c1c-aa128e932d5b,H.R.,Performance review required for Jennifer Martinez,completed,low,Schedule interview,2025-12-17
+5cda516f-1177-4806-a4ad-ab88c42ff945,HR,Employee  referral  bonus  claim  for  Jennifer  Martinez,in_progress,critical,Route to HR manager,2025-11-18
+e238b6f0-6e06-4913-890e-bb73c5bdebf4,Project Management,Scope change request for Initiative Beta,in_progress,high,Update project plan,2025-11-07
+cc500151-55bb-4ea3-b3c4-54a82b002051,QA,Test coverage analysis for user-profile,completed,low,Create test case,2025-11-16
+d6453b48-19f2-4739-a1e3-50956683c5d0,Sales,Contract renewal for FutureTech,in_progress,low,Notify account manager,2025-11-16
+87175c89-546f-404a-96e3-cc77b36d59ff,QA,Bug report: data not loading,in_progress,high,Assign to QA lead,2025-10-06
+891152a9-2da1-49cd-be59-342ac566bbd0,QA,Smoke testing for hotfix,approval,medium,Assign to QA lead,2025-10-29
+30c8b8ff-cb30-4bf9-bea2-21ca4bdd4c12,QA,SECURITY TESTING REQUIRED FOR REPORTS,in_progress,critical,Add to test queue,2025-10-25
+39456455-86ac-4913-981a-b5edc8e93579,Sales,QUOTE REQUEST FOR CLOUD DASHBOARD - QUANTITY 43,completed,low,Notify account manager,2025-12-24
+d79952f7-c39e-4abd-83a0-631c78878990,Finance,Need financial audit for Development department,approval,high,Route to accounts payable,2025-12-29
+64d8b725-cff4-4d92-9d02-afa19c7b81d9,Project Management,Team capacity planning needed,submitted,critical,Send status update,2025-11-11
+b64f769a-0279-4bfa-b0d5-5bcbe5a228b3,HR,Emergency contact update for Jennifer Martinez,submitted,medium,Assign to HR specialist,2025-11-23
+1987a008-60dc-48ec-b58b-6d0ddecf7346,Development,Load  testing  required  for  batch  processing,review,critical,Schedule code review,2025-10-08
+ecbc0cb4-d535-4c3d-9645-e7b1ae6155f9,,Purchase order creation for office equipment,in_progress,medium,Send for approval,2025-12-15
+6060cc89-9a98-4cd2-a973-9794dc9ef847,HR,Salary  review  required  for  Sales  Representative  position,completed,critical,Assign to HR specialist,2025-12-01
+8e450853-7045-496a-957f-c3e2df6c87da,finance,Need  financial  audit  for  QA  department,review,high,Route to accounts payable,2025-10-07
+8cabf624-c181-481a-b789-a029939d3d60,Development,Critical bug in user-profile causing slow performance,completed,low,Create JIRA ticket,2025-11-30
+60b7519e-d4d7-40c2-a4fe-14cfdaae6efc,Finance,Expense report submission for software licenses,completed,medium,Send for approval,2025-11-10
+3bd358f5-914d-4c8d-9c66-aba2a47da9a1,Development,Performance optimization needed for backend service,submitted,critical,Schedule code review,2025-12-31
+231420b3-5a56-4f88-a64c-f383b36956e1,HR,Request for leave from 2025-12-08 to 2026-01-03,completed,low,Process application,2025-12-13
+8760e104-9e72-4bc2-ad97-2dd4e766c5d0,Project Management,cross-team coordination meeting,completed,medium,Assign resources,2025-11-09
+e714df12-0b9a-44cb-b18b-abe81454ee70,Development,Third-party library update required,completed,medium,Deploy to staging,2025-12-29
+1547a4f1-9b01-44a9-9975-76f9ec29d9e6,HR,We need to hire a Designer for the Sales team,approval,critical,Assign to HR specialist,2025-12-13
+48a5a8f0-af9e-4163-b49e-e7b03b1b8f8d,Finance,Expense report submission for software licenses,approval,high,Generate report,2025-11-11
+5216f650-61eb-4ccd-8241-11e6a89e7c08,,Need to conduct exit interview for departing employee,review,medium,Assign to HR specialist,2025-10-13
+cc51277f-cb1b-4ffb-9332-a7651e151559,Development,CI/CD pipeline fix needed,review,critical,Create JIRA ticket,2025-10-29
+ba8dca96-0264-499a-927a-e92f81d8a428,Development,Database migration needed for user_sessions,completed,medium,Deploy to staging,2025-12-13
+522ff7e6-9b62-4c23-bd76-73b4d1fa882b,QA,Accessibility testing required,submitted,low,Add to test queue,2025-11-30
+11e314c7-e34c-4e01-a71e-64a15fb7af84,QA,Performance  testing  for  multi-language  support,review,critical,Update test plan,2025-10-26
+bca4eb83-d06e-4cfc-8b5a-54a458c968a0,Quality Assurance,API testing for /api/v1/users,in_progress,high,Schedule testing,2025-10-15
+9e337f58-926a-4dfe-b346-a68f38b6d908,Dev,Refactoring needed in notifications module,approval,critical,Schedule code review,2025-11-22
+3da26d23-8970-4982-886c-01c217c015c8,HR,Employee referral bonus claim for David Brown,submitted,critical,Review request,2025-12-29
+939919ce-83d0-41b3-b8e6-d3da2dd00cac,HR,Need to process termination for David Brown,in_progress,low,Schedule interview,2025-12-29
+5a3108fd-98e8-4eb5-9fc1-29f93c566340,Sales,partner registration for channel partner xyz,submitted,high,Create proposal,2025-12-30
+142034c3-f7af-428f-8fe7-c9fe67d4d62b,Project Management,Project  kickoff  meeting  setup,in_progress,low,Send status update,2025-11-24
+31fb9095-9cef-4e29-bd1f-b1ba2bfc9748,FINANCE,Foreign  currency  payment  processing,completed,medium,Route to accounts payable,2025-10-27
+d350c3cd-990e-435d-ace9-62c0a27b7a52,Finance,purchase order creation for office equipment,in_progress,medium,Process payment,2025-10-31
+06739c55-08fd-4212-9174-e415f26f51ab,Development,DEPLOYMENT REQUEST FOR STAGING ENVIRONMENT,review,medium,Investigate issue,2025-12-27
+b0ce1aba-7ba1-4247-b53b-97afb1617068,Sales,Discount approval for Innovation Labs deal,submitted,high,Create proposal,2025-11-27
+7a1fb6bb-3a45-4040-b56d-5b00e29c14ad,Project Management,Project escalation to management,completed,low,Review timeline,2025-11-16
+aeebe76a-4fc3-4975-932b-860a5b10a188,Sales,Demo scheduling with SmartBiz,review,high,Create proposal,2025-11-20
+18b3a239-36d6-43b3-bb94-d0f56417ee23,Development,CI/CD pipeline fix needed,approval,high,Investigate issue,2025-10-07
+1bf8b23c-4019-4000-be23-38a258dfcaef,HR,Need to process onboarding for new Software Engineer,approval,medium,Assign to HR specialist,2025-11-20
+87e5e693-63f8-4acb-95a2-f07fdb7cc2fb,Project Management,  Scope change request for Migration 2024  ,approval,critical,Update project plan,2025-10-13
+01183d95-7f96-4794-bb7b-6d223aaf79f7,Sales,DEMO SCHEDULING WITH INNOVATION LABS,approval,critical,Schedule follow-up,2025-12-25
+0510b507-2863-4e2f-9ee2-05dd41ce6c73,QA,Quality metrics report generation,review,critical,Assign to QA lead,2025-12-05
+c4dac56c-bd26-42dc-836d-f228638690ee,Sales,  Discount approval for Acme Corp deal  ,review,high,Assign to sales rep,2025-12-18
+3418e06e-964a-4fc8-9bb2-037d5182480f,Sales,Lost deal analysis for SmartBiz,in_progress,low,Create proposal,2025-12-01
+2062da96-2a98-40d0-9bf5-3c965fb93ce4,Sales,Partner registration for Channel Partner XYZ,review,low,Assign to sales rep,2025-11-12
+d753298d-0afb-4bfb-b3bc-2a01ded814f9,Project Management,Risk assessment for Initiative Beta,review,high,Schedule meeting,2025-10-25
+8ffddae2-f6f9-462a-ac55-db62063af067,Hr,Need to update benefits enrollment for Sarah Williams,review,high,Route to HR manager,2025-11-24
+e17b671f-ce2f-4f50-a1ed-7fe62ffc55b3,HR,Salary  review  required  for  Data  Analyst  position,approval,medium,Assign to HR specialist,2025-11-30
+5f19e92f-1e52-44a2-a2d7-d8c0bcb45da4,Project Management,Timeline extension request,submitted,critical,Schedule meeting,2025-12-19
+9b3a03e4-c4ee-4e94-8c8e-48c9b8dadf21,hr,Need  to  process  termination  for  Jennifer  Martinez,review,critical,Review request,2025-11-28
+dba19904-c811-4a92-938e-2d6932c0a4c7,Finance,Budget approval needed for Q4 HR expenses,review,low,Process payment,2025-12-21
+a7998c55-f5ec-4fb2-87e3-6c6be6dd04bf,HR,performance review required for mike johnson,approval,critical,Route to HR manager,2025-12-23
+99007d81-5212-4e7d-8bf7-ac03e5bf27d4,Project Management,Project status report required,completed,low,Update project plan,2025-12-13
+654469ca-f38c-4bc4-aa64-7aaa60a13edc,QA,Integration testing for auth and payments,in_progress,medium,Schedule testing,2025-10-31
+780581df-c392-471a-8f42-40029560aade,Project Management,Cross-team  coordination  meeting,approval,medium,Send status update,2025-10-18
+9da4c801-2b6f-4583-8904-f4c1975fb566,QA,Test environment setup needed,review,low,Create test case,2025-11-28
+d242b0bc-1fde-4856-9ffa-b35ef1b76524,Sale,Customer onboarding for NextLevel Enterprises,approval,critical,Notify account manager,2025-12-26
+9c072b1e-4344-4b42-b389-25a1396e8350,Project Management,Dependency tracking update needed,submitted,critical,Send status update,2025-12-12
+828ccdb6-e50e-4b5e-a110-bd210223f8e9,Project Management,Scope change request for Initiative Beta,submitted,high,Assign resources,2025-12-20
+36a7ee4b-8f3b-4d6c-a4fb-e75b87f923ff,Project Management,Budget tracking for Digital Transformation,in_progress,low,Schedule meeting,2025-10-21
+8efb41a8-642c-40a4-b7b3-3ee2908ac445,Development,Refactoring needed in search module,submitted,high,Deploy to staging,2025-11-26
+58bc2b67-927b-497e-af67-6493069dec3d,Project Management,DEPENDENCY TRACKING UPDATE NEEDED,submitted,low,Assign resources,2025-12-18
+6b882a92-cc31-40f6-b8a4-e11f2ef274cb,Finance,Capital expenditure approval for office equipment,review,high,Review budget,2025-12-22
+c45cda7b-2f2a-490b-ac7b-751d7cc63230,PM,  Stakeholder meeting scheduling  ,submitted,low,Review timeline,2025-11-27
+296350e5-afca-41c8-8cea-b49c30424788,development,Hotfix deployment for production issue,submitted,medium,Investigate issue,2025-12-10
+0f288006-3037-4e37-963d-234f86ac29a1,H R,Performance review required for Jane Doe,approval,medium,Process application,2025-12-17
+0ca4c723-d4ce-4392-bb03-7b96a4169507,Project Management,PROJECT TIMELINE UPDATE FOR PROJECT ALPHA,in_progress,medium,Schedule meeting,2025-12-26
+8b6114c1-7218-4946-ad89-a1b2ae795637,Finace,Payroll adjustment for Jennifer Martinez,review,critical,Generate report,2025-12-10
+0cf47da7-87b2-4a76-b295-33f404fd37e1,HR,Employee James Taylor needs relocation assistance,approval,critical,Review request,2025-11-17
+11ab9597-1527-4758-8568-6676fa855b52,Project Management,Stakeholder  meeting  scheduling,in_progress,high,Assign resources,2025-12-04
+cf91aee6-38b9-4930-b2ff-8fd07c672d1c,Sales,Quote request for Analytics Platform - quantity 48,review,critical,Create proposal,2025-11-04
+aecfe918-a92d-4787-8af0-c069e31414cf,QA,User acceptance testing coordination,review,critical,Add to test queue,2025-11-01
+ae43c289-68c0-4e6e-baf0-39c50192e20d,Project Management,change management for new workflow implementation,completed,critical,Assign resources,2025-11-03
+1808c7a9-3253-4471-842e-08fa607e6a7c,Finance,Process invoice #86381 from vendor DigiServices,submitted,high,Review budget,2025-11-20
+58d9d1ac-d965-4179-a984-f8844b5614cf,HR,NEED TO PROCESS TERMINATION FOR JOHN SMITH,submitted,high,Schedule interview,2025-10-28
+397bfdcc-b94b-4192-b3f3-2bfc4e8fca16,Development,Performance optimization needed for backend service,review,medium,Investigate issue,2025-10-28
+110c016f-148e-4196-aedd-28bd6e61be0f,Project Management,Project timeline update for Digital Transformation,approval,critical,Assign resources,2025-10-20
+7edea9ad-cf9e-472a-8d3d-068f51eba04a,Development,  Infrastructure upgrade for backend service  ,completed,medium,Deploy to staging,2025-10-20
+f230034a-06d2-4d2e-99e5-e33386af43d2,SALES,RFP  response  preparation  for  SmartBiz,approval,high,Update CRM,2025-12-04
+0b8076a8-543c-4b8f-87a3-1c6a0551c3b3,QA,Accessibility testing required,submitted,low,Assign to QA lead,2025-11-25
+08edfee0-9054-498d-a78a-d7cb9b239286,Sales,RFP response preparation for Acme Corp,submitted,low,Update CRM,2025-11-06
+9eaeef2c-7ad0-4869-9582-66401b123f23,QA,Load testing for backend service,in_progress,medium,Assign to QA lead,2025-11-22
+bf3fa3c4-fffb-4329-9508-8364bb2f319c,Financ,Reimbursement request for software licenses,submitted,high,Review budget,2025-10-24
+2f97370d-aa19-43c6-8059-49252ad4fd15,Sales,Lost  deal  analysis  for  FutureTech,completed,critical,Create proposal,2025-10-08
+3958a947-f90c-4c87-b91b-76155e1147fb,Finance,Quarterly budget review for Project Management,review,critical,Process payment,2025-12-12
+559695f8-52d8-4c4e-83e2-4e8ecfb7bcf6,,  Requesting sabbatical leave for 3 months  ,in_progress,critical,Assign to HR specialist,2025-11-13
+bd5e2d67-de8e-48da-b3c1-568ba18ff091,Saless,Sales forecast update for Q4,approval,critical,Create proposal,2025-11-25
+c73836de-df7d-41fe-b03a-2089b63945de,Project Management,Scope change request for Digital Transformation,in_progress,low,Review timeline,2025-11-02
+4360832c-de6c-4d63-9850-11ac957d2720,QA,Integration testing for auth and payments,submitted,medium,Create test case,2026-01-02
+487e7a26-f8bd-4b36-8d7d-0984d51e9481,Finance,FOREIGN CURRENCY PAYMENT PROCESSING,completed,high,Generate report,2025-10-29
+143a1a7d-bdc2-44aa-b4f8-c0e35f80e316,QA,Accessibility testing required,approval,high,Add to test queue,2025-12-06
+dfea3cb0-54c8-42c4-beb7-107bcb168b0f,HR,request for leave from 2025-12-25 to 2025-12-26,approval,high,Schedule interview,2025-10-15
+d6b95ade-dd39-4a19-a133-f11d599bcc38,,  Request for leave from 2025-12-10 to 2025-12-27  ,in_progress,critical,Schedule interview,2025-11-28
+0d53beb8-a6d2-4539-8da9-7ee5d17c762e,Development,Deployment request for UAT environment,completed,low,Schedule code review,2025-12-25
+422766dd-79ad-4ec1-b201-210403dd1ae5,Project Management,Team capacity planning needed,review,low,Assign resources,2025-12-15
+3d4e6486-ad5d-49e3-b9df-2fd01f2690bb,Project Management,Project status report required,approval,critical,Send status update,2025-11-11
+b3906a81-c1da-416b-9a1d-c655413b3b59,QA,Accessibility testing required,completed,medium,Assign to QA lead,2025-11-04
+59c5eaa3-ad55-49ca-86f5-aaa15ad3b8e5,H R,Request for leave from 2025-12-06 to 2025-12-28,approval,high,Route to HR manager,2025-12-27
+96ca9512-3a03-4686-9603-a3850a236c3d,Sales,  New lead follow-up required for TechStart Inc  ,submitted,high,Create proposal,2025-11-02
+27f01d38-04fc-4341-a0f2-11c241ea2fc9,HR,Request for leave from 2025-12-19 to 2026-01-04,approval,critical,Review request,2025-11-05
+57428a75-e785-4c62-b184-98890e8fb951,Finance,Payment processing for vendor DigiServices,in_progress,medium,Route to accounts payable,2025-10-24
+70b4d94f-5a5d-416b-a670-735a5db975bf,HR,Update job description for Finance Analyst opening,in_progress,medium,Schedule interview,2025-10-06
+5afce3c6-57c9-4552-9e40-151cbe542096,Sales,Discount approval for CloudFirst deal,in_progress,low,Create proposal,2025-10-10
+33e56d30-6427-4244-bfec-c82388a08382,Project Management,Budget tracking for Project Alpha,completed,low,Schedule meeting,2025-12-01
+7cfe6299-0da4-461e-a260-103bb378d359,Project Management,timeline extension request,approval,medium,Review timeline,2025-10-09
+3621b5cd-40e0-4388-97b1-dcd2aa269d78,QA,Smoke  testing  for  hotfix,in_progress,low,Update test plan,2025-12-09
+19b1cb25-95ed-4d66-934d-75a7d0078d83,Project Management,Timeline extension request,in_progress,medium,Send status update,2025-12-26
+77be1147-62e7-4c9b-ad2c-11120239d117,Finace,Purchase order creation for office equipment,completed,critical,Generate report,2025-10-19
+67477db9-633b-4aed-85dd-0f408fea358d,QA,Mobile testing on iPhone 15,review,critical,Schedule testing,2025-11-26
+552e0162-4f4d-4917-8da8-bead82c1ed49,Project Management,Resource  conflict  resolution,approval,low,Send status update,2025-11-06
+4ade0b3c-e7fb-413b-a77b-f0a287c790ce,Development,Code review needed for PR #506,approval,critical,Deploy to staging,2025-11-28
+30228b77-82e2-49e2-b5ca-777f8a4acf77,QA,  Performance testing for multi-language support  ,submitted,low,Update test plan,2025-11-26
+93087bf5-7a0e-4247-a19c-d79976c650ad,,Salary review required for Finance Analyst position,approval,high,Process application,2025-11-15
+4cd5effd-8d0e-48db-8ad8-78338d39c367,Qa,Test data preparation for regression,completed,low,Update test plan,2025-12-30
+bb70c0bd-1f3e-46cb-88ec-bb7701d889f9,H R,Employee Emily Davis needs relocation assistance,approval,high,Review request,2025-11-12
+2eb6570e-e117-4140-8397-b3c2e71a913d,Finance,budget reallocation from project management to finance,review,critical,Review budget,2025-10-06
+551930b2-8412-46a1-80f2-259b7c46b71b,Development,HOTFIX DEPLOYMENT FOR PRODUCTION ISSUE,completed,high,Schedule code review,2025-10-11
+b71bb8e6-cdbf-47db-a628-9f768adf75a2,QA,smoke testing for hotfix,approval,critical,Update test plan,2025-10-18
+1d3567d0-5654-45cf-80cd-3445ebf5ecec,Sales,Contract renewal for Digital Dynamics,submitted,critical,Notify account manager,2025-11-01
+a97fbaef-5aa7-4009-a4f6-3b635d02cc53,Development,CI/CD PIPELINE FIX NEEDED,approval,critical,Schedule code review,2025-12-21
+cec685b8-7908-4b0d-ad67-5c56490cdd85,QA,Accessibility testing required,in_progress,medium,Add to test queue,2025-10-17
+3c938f3e-4916-4064-adad-1a671e8968a5,Finance,Budget  reallocation  from  Project  Management  to  Sales,review,low,Process payment,2025-11-08
+a02c573c-87ca-4b5f-b323-d2224b6a5c67,Finance,Credit note processing for order #98079,submitted,medium,Generate report,2026-01-03
+b8bebaa6-b8a9-48e1-b5c5-4bf55d648c37,Finance,need financial audit for qa department,submitted,medium,Process payment,2025-12-19
+1b01a822-e047-44dd-8650-90b5dd0ebb5a,Sales,commission dispute for deal-3858,approval,critical,Assign to sales rep,2025-11-01
+97b3119a-e1e8-42e9-9183-9937a84405bb,HR,medical leave documentation required,review,medium,Route to HR manager,2026-01-04
+ff12ac16-3ec5-458e-955f-2973fd9eb0cd,Finace,Process invoice #52941 from vendor InnovateTech,approval,high,Send for approval,2025-11-16
+9eb85f4f-4e3a-4ca7-be62-4f4f2f173a27,Project Management,Dependency tracking update needed,submitted,critical,Review timeline,2025-12-05
+754fb9c9-e83d-4ebd-93a5-9710404a84e5,Finance,Payroll adjustment for Jennifer Martinez,review,critical,Route to accounts payable,2025-11-16
+0c41b2e6-da35-4081-9eb4-5b636aad58c3,HR,Requesting sabbatical leave for 3 months,approval,critical,Review request,2025-12-16
+c1dc04c1-5ac0-4274-ba97-c43e9356ecd2,QA,User acceptance testing coordination,review,critical,Update test plan,2025-10-30
+34d0e412-80e5-4f66-b21c-0710ad8ec918,Project Management,Project status report required,submitted,medium,Send status update,2025-10-28
+8a5fc5d8-ad80-4456-b6a9-3005945b8877,project management,Timeline extension request,in_progress,medium,Assign resources,2025-10-31
+81fab835-2f82-4302-9bf9-5c0ed245ef1d,Development,New microservice setup for payment gateway,in_progress,high,Create JIRA ticket,2025-10-13
+03c81494-3444-465a-bc5e-6ee85d96b8f8,Sales,Demo scheduling with Global Industries,in_progress,low,Schedule follow-up,2025-12-22
+5542e686-2e32-4a17-85f4-9ec2e74b42ae,HR,Team building event planning for Marketing department,review,high,Review request,2025-12-24
+b10e129b-463f-4988-a8db-e50ae87a75b5,HR,Need to update benefits enrollment for Jane Doe,submitted,high,Assign to HR specialist,2025-12-19
+fadf432b-865a-4653-a7d6-56189cfa6f6a,Project Management,Vendor coordination for Platform Upgrade,review,high,Send status update,2025-12-30
+7118694b-54d6-4a91-a5f1-115e4487bdee,qa,API testing for /api/v1/users,completed,high,Create test case,2025-11-03
+f5d1a016-70e2-4474-8d19-8ec46aa19603,Development,Load testing required for real-time sync,in_progress,medium,Deploy to staging,2025-10-13
+c04a6571-f3e6-4ec2-ab25-6d231360a168,QA,User acceptance testing coordination,completed,high,Schedule testing,2025-10-17
+bf71ab7f-fa99-4fb9-b533-4dcee72559f8,Sale,RFP response preparation for CloudFirst,in_progress,medium,Create proposal,2025-12-21
+8766ec0d-bd0f-4fae-a8e0-9532bfb8f016,HR,Need to update benefits enrollment for Lisa Anderson,completed,medium,Process application,2025-12-17
+3ff811c7-661b-45a0-9f52-0f5b1c3ebd80,Finance,Budget  reallocation  from  QA  to  QA,completed,low,Route to accounts payable,2025-10-29
+d5beeefe-c267-4286-a2c1-8553c2ecb273,Qa,Performance testing for multi-language support,completed,low,Update test plan,2025-12-04
+a9f23b1b-4bd3-4be6-a6ef-af8aa71210b3,Development,Database migration needed for user_sessions,completed,low,Investigate issue,2025-12-30
+9d3c63ab-590f-4b5b-89a4-0feba90805cf,Finance,Invoice dispute with vendor CloudServices Inc,in_progress,critical,Generate report,2025-11-29
+fa39b0c4-048d-4f5d-9c15-e607c8f71896,Project Management,  Team capacity planning needed  ,submitted,low,Send status update,2025-11-03
+1431c0f7-5c43-4f13-b93b-0df818f22836,Sales,UPSELL OPPORTUNITY IDENTIFIED AT DATADRIVEN CO,in_progress,low,Update CRM,2025-11-10
+ab188ca0-f6f9-448d-beb8-266c91dbd068,QA,Integration  testing  for  auth  and  payments,review,medium,Assign to QA lead,2025-10-28
+089c0ba4-b333-4d12-88df-d5917245ddef,Sales,Sales forecast update for Q3,completed,medium,Assign to sales rep,2025-10-13
+d3a44c2c-59bc-486c-9ceb-4d4c96495e43,Project Management,RESOURCE ALLOCATION NEEDED FOR MIGRATION 2024,submitted,critical,Send status update,2025-12-02
+4d73b75e-7840-4f8e-aed2-1a20cde5dfd8,Development,Refactoring needed in dashboard module,review,medium,Schedule code review,2025-12-04
+e74d0ef6-aae3-49d4-8d50-7c6c0db8caa8,Development,Load testing required for export functionality,review,high,Investigate issue,2025-12-15
+3a25a94f-c193-444a-8887-7cddda7b5338,,Overtime approval needed for Support team,in_progress,critical,Process application,2025-12-23
+b4794a11-c525-45fb-9587-ab68726d59d1,Development,  Critical bug in dashboard causing timeout errors  ,in_progress,low,Deploy to staging,2025-10-27
+082e9a3c-ba1b-4a23-9d91-8b8a7355bab4,HR,I NEED TO SCHEDULE INTERVIEWS FOR THE HR SPECIALIST POSITION,review,medium,Assign to HR specialist,2025-10-25
+1646d2f8-83be-4b6e-aeb7-94e39333e943,Development,Code review needed for PR #144,approval,high,Create JIRA ticket,2026-01-04
+4f896b7f-96e7-436f-8f83-5b6e270e846f,Sales,RFP response preparation for Innovation Labs,approval,medium,Assign to sales rep,2025-10-24
+f10c5838-70bd-4013-91fc-bca76b11bce5,QA,Mobile testing on iPad Pro,in_progress,medium,Assign to QA lead,2025-11-17
+95616206-1d74-4f9f-b205-a7b323aca154,Sales,  Upsell opportunity identified at Digital Dynamics  ,completed,critical,Create proposal,2025-11-06
+5722ff88-37cc-4a7d-b73a-540411651f26,HR,Employee referral bonus claim for Lisa Anderson,approval,low,Review request,2025-12-10
+f5301895-4ddc-494b-bf3d-0719e082f93d,QA,Smoke testing for hotfix,submitted,low,Create test case,2025-10-10
+0b99c923-a06f-49f2-9dfc-e28a7425acbb,HR,Performance review required for Robert Wilson,submitted,critical,Process application,2025-10-18
+7d56e210-54f5-42b1-a157-d43630271408,Dev,DOCUMENTATION UPDATE FOR REST API V2,submitted,critical,Assign to dev team,2025-10-23
+1b5fab68-144b-425c-9bce-c52a62478386,QA,Exploratory testing for new feature,approval,critical,Assign to QA lead,2026-01-01
+742baf6a-79f3-49ee-8c6f-59c08b1cf2b3,HR,Need to update benefits enrollment for John Smith,submitted,medium,Assign to HR specialist,2025-11-30
+1e44387c-5cb3-4f3f-8499-94cf07351ad7,QA,Automation script needed for regression,in_progress,critical,Update test plan,2025-11-24
+a9b40af8-c2a7-44d5-aa40-4d12b132e658,HR,Background  check  needed  for  new  hire,review,critical,Review request,2025-12-18
+d2c1c0ea-3c48-43ef-b50a-8aa446284607,QA,bug report: slow performance,completed,critical,Schedule testing,2025-10-18
+4ca95b2b-083e-4fba-b135-fb111359b196,PM,SCOPE CHANGE REQUEST FOR PLATFORM UPGRADE,approval,low,Send status update,2025-12-12
+e3b8d94d-f140-4147-8397-644ab07d99af,QA,  API testing for /api/v1/users  ,review,medium,Assign to QA lead,2025-11-28
+8a2ded88-ef9f-4f3c-8f48-2b319cd1b277,QA,TEST DATA PREPARATION FOR REGRESSION,approval,low,Add to test queue,2025-12-23
+d1b1e982-67d3-4e4a-86e0-341688e308c1,Finance,Travel expense claim for client meeting in NYC,review,low,Process payment,2025-11-17
+687da802-c547-4f83-b0a9-c241221ab481,QA,Test case creation for real-time sync,review,critical,Add to test queue,2025-11-19
+5100848a-b3f8-4a27-9a66-cdaad38716c7,QA,Bug report: incorrect calculations,approval,critical,Schedule testing,2025-11-04
+86278540-7e20-4629-a10b-084837db9aeb,Finance,Purchase order creation for office equipment,completed,medium,Review budget,2025-10-16
+1ffff6c8-9154-4e1c-93fc-a8884e4cc2b8,QA,Smoke  testing  for  hotfix,review,critical,Assign to QA lead,2025-11-16
+9690d65b-86ca-4f70-ac4b-696b4881f0e9,Sales,Customer onboarding for Innovation Labs,approval,critical,Schedule follow-up,2025-12-13
+07c678e7-e96c-469e-9980-9592cedd146c,Project Management,Resource conflict resolution,in_progress,critical,Send status update,2025-10-16
+b3d25113-b549-4fff-b543-3797944e57d5,Sales,Discount approval for Innovation Labs deal,submitted,critical,Notify account manager,2025-10-07
+34e7a4b1-f2b4-458e-ac08-1464ef7e3c3c,QA,User acceptance testing coordination,submitted,high,Assign to QA lead,2025-11-07
+b9b17278-5b48-4425-905a-a90c0c2a1680,QA,API testing for /api/v1/users,in_progress,medium,Assign to QA lead,2025-12-28
+4b5c794d-3160-441d-ad49-fa1a198ed4cd,Development,Refactoring needed in user-profile module,completed,high,Investigate issue,2025-11-12
+15ba569f-7873-465d-b4c0-e8c9b86981df,HR,I need to schedule interviews for the HR Specialist position,in_progress,critical,Process application,2025-11-15
+62d1117a-5034-4eef-9793-daa3f56bba03,QA,TEST ENVIRONMENT SETUP NEEDED,in_progress,low,Assign to QA lead,2025-11-29
+50e1acda-4df8-4302-a467-5bea909f8beb,Development,Technical debt cleanup in user-profile,review,high,Create JIRA ticket,2025-12-27
+9092272a-77b6-4f2b-8a83-f606a04d39c5,Development,Technical debt cleanup in authentication,in_progress,critical,Schedule code review,2025-10-13
+1237bc41-37dc-4e74-96b9-3450198ecd5d,Finance,  Process invoice #70220 from vendor DigiServices  ,in_progress,high,Send for approval,2025-11-01
+35011f33-832e-4882-abb8-c74a9fc5724e,Finance,Capital  expenditure  approval  for  office  equipment,completed,critical,Process payment,2025-12-08
+defd03ff-d6c2-4d7b-b339-4e68f0db3ca2,HR,  Performance review required for Mike Johnson  ,approval,low,Review request,2025-11-30
+eacf7782-e6be-4013-beae-dc4c5c8e4891,QA,Security testing required for reports,review,medium,Schedule testing,2025-11-10
+7be92ebf-238b-49f7-977a-b788e08b9ea4,Sales,  Trade show registration for TechConf 2024  ,review,critical,Assign to sales rep,2025-10-26
+bbd2a4d5-414f-43fe-85de-9f1d7e73729e,Project Management,  Dependency tracking update needed  ,approval,critical,Review timeline,2025-12-28
+5cf95117-636d-4117-a969-ccfc3c127f5b,,PROJECT KICKOFF MEETING SETUP,completed,medium,Assign resources,2025-10-31
+ef65bb49-1371-48e4-b79b-08a7130ebe86,QA,Test environment setup needed,submitted,high,Create test case,2025-12-30
+06e6db61-3caf-4363-89bf-964968bcd20e,Q.A.,exploratory testing for new feature,submitted,high,Assign to QA lead,2025-10-27
+15fa0196-d659-4f22-b73a-d1a0389faefc,Development,hotfix deployment for production issue,completed,medium,Schedule code review,2025-12-06
+195555fc-7e3a-49f5-8749-c09133d27f2a,SALES,New lead follow-up required for Innovation Labs,in_progress,low,Notify account manager,2025-12-05
+c78a628e-31de-4d01-8be0-4714dd84ecc7,Development,Code review needed for PR #204,completed,low,Schedule code review,2025-12-06
+b8573a54-92d6-4b4b-938b-724892f2f41a,Finance,  Payment processing for vendor TechCorp  ,completed,low,Process payment,2025-10-08
+9e210284-8a18-479f-8217-5b9fd1ed5dbd,Finance,  Process invoice #24949 from vendor TechCorp  ,review,critical,Send for approval,2025-12-19
+5a7d6da3-eb21-4fac-86c1-a5dce0e5b829,Development,Refactoring needed in user-profile module,submitted,critical,Assign to dev team,2025-10-20
+39feab59-c358-4d4a-b3e9-242b1ce5048b,QA,Performance testing for multi-language support,in_progress,medium,Create test case,2025-12-13
+60e43c21-86a4-46c4-a3af-2531af3e4e7d,Development,Performance optimization needed for backend service,review,critical,Deploy to staging,2025-10-20
+b748353f-9c87-4f74-85d1-7a78ae001029,Fin,Credit note processing for order #14056,submitted,critical,Review budget,2025-11-26
+82758ea7-f802-46bd-b880-09eab243e248,QA,API testing for /api/v1/users,completed,low,Add to test queue,2025-12-07
+7cd6e030-56c5-49e3-a7ea-26e8c4de11c7,Project Management,budget tracking for initiative beta,review,high,Update project plan,2025-11-29
+6367d759-9495-46d2-91f8-6698f6e4b22d,Development,Technical debt cleanup in reports,review,high,Deploy to staging,2025-12-08
+06c8382d-00ae-4475-9921-00054ddd578d,Sales,Territory reassignment request,in_progress,critical,Assign to sales rep,2025-10-15
+e278874e-bc02-43ad-83f4-4672c4d959ff,QA,quality metrics report generation,approval,high,Update test plan,2025-11-25
+df42e471-31fc-4d32-939f-515e4d83d2be,Project Management,Project escalation to management,approval,low,Schedule meeting,2025-10-29
+36abefb4-92cb-45ba-945b-6e140b981cf9,QA,Smoke  testing  for  hotfix,submitted,critical,Update test plan,2025-12-25
+077741be-b2ab-461c-b957-aee2af37060d,Sales,RFP response preparation for DataDriven Co,in_progress,high,Schedule follow-up,2025-10-17
+d2fc38d1-fbf2-40a2-9c60-aba085e33e8d,Finance,Tax documentation required for 2023 filing,submitted,high,Generate report,2025-12-15
+8213ebc2-74c3-4796-93bb-5cf99b81cfd2,,documentation update for rest api v2,completed,low,Investigate issue,2025-10-17
+ec039f74-556b-4e26-9c14-c4a788c04f9e,HR,I NEED TO SCHEDULE INTERVIEWS FOR THE SOFTWARE ENGINEER POSITION,approval,low,Review request,2025-12-07
+15f15044-e8e6-494a-b69d-57a18bc16b51,Finance,Foreign currency payment processing,completed,medium,Route to accounts payable,2025-12-07
+7f44f2db-d9ae-4f6b-83be-19a84187fa3a,HR,need to conduct exit interview for departing employee,completed,medium,Review request,2025-11-30
+59847397-6c24-4e88-9aa5-2a9bc9dbed69,HR,Performance review required for Mike Johnson,review,critical,Route to HR manager,2025-11-26
+6bd6cbb0-569b-4ded-83f5-0bd0ca6cc49e,Finance,Payroll adjustment for Lisa Anderson,completed,medium,Generate report,2025-11-21
+035e5278-b2ec-4b92-8347-578ef4c7c4cc,Project Management,BUDGET TRACKING FOR PLATFORM UPGRADE,review,medium,Update project plan,2025-11-10
+057c8ad9-6e4d-440d-ac7e-cbab9947eee1,Development,Login  page  not  loading  on  Firefox,review,medium,Create JIRA ticket,2025-10-31
+0a60aaf2-977e-420e-a00d-2d2f4d5ae122,Sales,lost deal analysis for cloudfirst,completed,high,Notify account manager,2025-10-23
+b90aa32b-fa38-4632-b454-d589b285c2f0,Development,security patch required for cve-2024-1234,review,low,Assign to dev team,2025-10-25
+50ef42e7-b371-4404-8303-c46ef8081cd6,Development,  Login page not loading on Firefox  ,approval,critical,Investigate issue,2025-12-02
+b75389f9-d257-4e62-8f66-b0fc01f239bc,HR,Employee David Brown needs relocation assistance,in_progress,medium,Assign to HR specialist,2025-12-05
+49bbc21d-67b3-4510-844f-8862280d329f,Qa,Test coverage analysis for authentication,in_progress,medium,Schedule testing,2025-11-03
+1cca169b-edd0-407e-8d66-c33a6d59bb7b,project management,Risk assessment for Initiative Beta,in_progress,critical,Schedule meeting,2025-10-21
+fbf354d3-b085-477f-9bf1-250da5c785bd,Development,Critical bug in user-profile causing timeout errors,submitted,high,Create JIRA ticket,2025-12-02

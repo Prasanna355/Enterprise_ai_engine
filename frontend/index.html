@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enterprise AI Engine</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <h1>Enterprise AI Engine</h1>
+            <p class="subtitle">Central AI Engine for Cross-Department Intelligence</p>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Request Form Section -->
+            <section class="card request-section">
+                <h2>Submit Enterprise Request</h2>
+                <form id="requestForm">
+                    <div class="form-group">
+                        <label for="requestText">Request Description</label>
+                        <textarea
+                            id="requestText"
+                            name="request_text"
+                            placeholder="Describe your request (e.g., 'I need to hire a software developer for the backend team')"
+                            required
+                        ></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label for="currentStage">Current Stage</label>
+                        <select id="currentStage" name="current_stage">
+                            <option value="Initial">Initial</option>
+                            <option value="In Progress">In Progress</option>
+                            <option value="Review">Review</option>
+                            <option value="Approval">Approval</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-primary" id="submitBtn">
+                        <span class="btn-text">Analyze Request</span>
+                        <span class="spinner hidden"></span>
+                    </button>
+                </form>
+            </section>
+
+            <!-- Result Section -->
+            <section class="card result-section hidden" id="resultSection">
+                <h2>AI Analysis Result</h2>
+                <div class="result-content">
+                    <!-- Department Badge -->
+                    <div class="result-header">
+                        <span class="department-badge" id="departmentBadge">HR</span>
+                        <span class="confidence-indicator" id="confidenceIndicator">
+                            <span class="confidence-value">87%</span>
+                            <span class="confidence-bar">
+                                <span class="confidence-fill"></span>
+                            </span>
+                        </span>
+                    </div>
+
+                    <!-- Result Details -->
+                    <div class="result-details">
+                        <div class="result-row">
+                            <span class="label">Intent:</span>
+                            <span class="value" id="intentValue">-</span>
+                        </div>
+                        <div class="result-row">
+                            <span class="label">Recommended Action:</span>
+                            <span class="value" id="actionValue">-</span>
+                        </div>
+                        <div class="result-row">
+                            <span class="label">Human Approval:</span>
+                            <span class="value" id="approvalValue">
+                                <span class="approval-badge">-</span>
+                            </span>
+                        </div>
+                        <div class="result-row">
+                            <span class="label">Processing Time:</span>
+                            <span class="value" id="processingTime">-</span>
+                        </div>
+                    </div>
+
+                    <!-- Alternative Actions -->
+                    <div class="alternatives" id="alternativesSection">
+                        <h4>Alternative Actions</h4>
+                        <ul id="alternativesList"></ul>
+                    </div>
+
+                    <!-- Explanation -->
+                    <div class="explanation">
+                        <h4>AI Explanation</h4>
+                        <p id="explanationText">-</p>
+                    </div>
+
+                    <!-- Confidence Breakdown -->
+                    <div class="confidence-breakdown" id="confidenceBreakdown">
+                        <h4>Confidence Breakdown</h4>
+                        <div class="breakdown-items">
+                            <div class="breakdown-item">
+                                <span class="breakdown-label">Department</span>
+                                <div class="breakdown-bar">
+                                    <div class="breakdown-fill" id="deptConfidence"></div>
+                                </div>
+                                <span class="breakdown-value" id="deptConfidenceValue">0%</span>
+                            </div>
+                            <div class="breakdown-item">
+                                <span class="breakdown-label">Intent</span>
+                                <div class="breakdown-bar">
+                                    <div class="breakdown-fill" id="intentConfidence"></div>
+                                </div>
+                                <span class="breakdown-value" id="intentConfidenceValue">0%</span>
+                            </div>
+                            <div class="breakdown-item">
+                                <span class="breakdown-label">Action</span>
+                                <div class="breakdown-bar">
+                                    <div class="breakdown-fill" id="actionConfidence"></div>
+                                </div>
+                                <span class="breakdown-value" id="actionConfidenceValue">0%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Recent Requests Section -->
+            <section class="card history-section">
+                <h2>Recent Requests</h2>
+                <div id="historyList" class="history-list">
+                    <p class="empty-state">No requests yet. Submit a request above to get started.</p>
+                </div>
+            </section>
+        </main>
+
+        <!-- Status Bar -->
+        <footer class="status-bar">
+            <div class="status-item">
+                <span class="status-dot" id="apiStatus"></span>
+                <span>API</span>
+            </div>
+            <div class="status-item">
+                <span class="status-dot" id="dbStatus"></span>
+                <span>Database</span>
+            </div>
+            <div class="status-item">
+                <span class="status-dot" id="redisStatus"></span>
+                <span>Redis</span>
+            </div>
+            <div class="status-item">
+                <span class="status-dot" id="milvusStatus"></span>
+                <span>Milvus</span>
+            </div>
+        </footer>
+    </div>
+
+    <script src="/static/js/app.js"></script>
+</body>
+</html>
